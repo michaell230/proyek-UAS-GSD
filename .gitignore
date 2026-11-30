@@ -1,0 +1,27 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Credentials & Environment Secrets (JANGAN PERNAH COMMIT API KEY)
+.env
+*.env
+.licenses/
+
+# Model Checkpoints & Cache Besar
+*.pt
+*.pth
+*.ckpt
+.cache/
+
+# OS & Editor Temp Files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.docx
+~$*.xlsx
