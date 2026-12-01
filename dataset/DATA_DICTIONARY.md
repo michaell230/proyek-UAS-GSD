@@ -1,70 +1,86 @@
-# Kamus Data (Data Dictionary)
+# Kamus Data (Data Dictionary) - Knowledge Graph Riset FMIPA UNESA
 
-> Dokumen ini wajib diisi lengkap sebagai bukti *cleaning* dan *archiving* dataset mandiri sesuai ketentuan `UAS-GSD26.pdf`.
-
----
-
-## 1. Tabel Entitas (Nodes)
-
-### A. `processed/nodes_dosen.csv`
-| Kolom | Tipe Data | Deskripsi | Contoh Nilai |
-| :--- | :--- | :--- | :--- |
-| `author_id` | `string` | ID unik penulis dari OpenAlex / SINTA | `A50...` |
-| `nama_bersih` | `string` | Nama lengkap dosen tanpa gelar akademik | `Ibnu Febry Kurniawan` |
-| `prodi` | `string` | Program studi asal di FMIPA UNESA | `S1 Sains Data` |
-| `total_publikasi` | `int` | Jumlah publikasi terindeks (rentang tahun proyek) | `24` |
-| `total_sitasi` | `int` | Akumulasi sitasi publikasi dosen | `145` |
-
-### B. `processed/nodes_publikasi.csv`
-| Kolom | Tipe Data | Deskripsi | Contoh Nilai |
-| :--- | :--- | :--- | :--- |
-| `work_id` | `string` | ID unik karya ilmiah dari OpenAlex | `W43...` |
-| `judul` | `string` | Judul publikasi ilmiah | `Graph Neural Network...` |
-| `abstrak` | `string` | Teks abstrak hasil rekonstruksi dari `abstract_inverted_index` | `This study explores...` |
-| `tahun_terbit` | `int` | Tahun publikasi diterbitkan | `2024` |
-| `jenis_publikasi` | `string` | Tipe publikasi (`article`, `proceedings-article`, dll.) | `article` |
-
-### C. `processed/nodes_topik.csv`
-| Kolom | Tipe Data | Deskripsi | Contoh Nilai |
-| :--- | :--- | :--- | :--- |
-| `topic_id` | `string` | ID unik topik/sub-bidang dari OpenAlex | `T10...` |
-| `nama_topik` | `string` | Nama topik riset spesifik (bukan kategori terlalu umum) | `Graph Neural Networks` |
+> Dokumen ini menjelaskan skema dataset referensi (`reference/`) dan hasil pemrosesan (`processed/`) sebagai bagian dari dokumentasi & *archiving* dataset mandiri sesuai ketentuan `UAS-GSD26.pdf`.
 
 ---
 
-## 2. Tabel Relasi (Edges)
+## 1. Dataset Referensi (`dataset/reference/`)
 
-### A. `processed/edges_menulis.csv`
+### `master_dosen_fmipa.csv`
+| Kolom | Tipe Data | Deskripsi |
+| :--- | :--- | :--- |
+| `nama_lengkap` | `string` | Nama resmi 52 dosen aktif dari 5 program studi serumpun FMIPA UNESA (tanpa gelar) |
+| `prodi` | `string` | Program studi asal (`S1 Sains Data`, `S1 Kecerdasan Artifisial`, `S1 Matematika`, `S1 Sains Aktuaria`, `S1 Pendidikan Matematika`) |
+
+---
+
+## 2. Tabel Entitas / Simpul (`dataset/processed/nodes_*.csv`)
+
+### A. `nodes_dosen.csv`
+| Kolom | Tipe Data | Deskripsi |
+| :--- | :--- | :--- |
+| `author_id` | `string` | ID unik penulis dari OpenAlex (atau `FMIPA_XXXX` jika kosong) |
+| `nama_dosen` | `string` | Nama lengkap dosen terpadankan |
+| `prodi` | `string` | Program studi asal di FMIPA UNESA |
+| `jumlah_publikasi_fmipa` | `int` | Jumlah publikasi terindeks (rentang tahun proyek) |
+| `total_sitasi` | `int` | Akumulasi sitasi publikasi dosen |
+
+### B. `nodes_publikasi.csv`
+| Kolom | Tipe Data | Deskripsi |
+| :--- | :--- | :--- |
+| `work_id` | `string` | ID unik karya ilmiah dari OpenAlex (`W...`) |
+| `judul` | `string` | Judul publikasi ilmiah |
+| `abstrak` | `string` | Teks abstrak hasil rekonstruksi dari `abstract_inverted_index` |
+| `tahun_terbit` | `int` | Tahun publikasi diterbitkan (2020–2026) |
+| `jenis_publikasi` | `string` | Tipe publikasi (`article`, `proceedings-article`, dll.) |
+| `jumlah_sitasi` | `int` | Jumlah sitasi artikel |
+| `doi` | `string` | Tautan DOI artikel (jika tersedia) |
+
+### C. `nodes_topik.csv`
+| Kolom | Tipe Data | Deskripsi |
+| :--- | :--- | :--- |
+| `topic_id` | `string` | ID unik topik/sub-bidang dari OpenAlex (`T...`) |
+| `nama_topik` | `string` | Nama topik riset spesifik |
+| `subfield` | `string` | Sub-bidang keilmuan OpenAlex |
+| `field` | `string` | Bidang keilmuan OpenAlex |
+| `domain` | `string` | Domain keilmuan utama OpenAlex |
+
+---
+
+## 3. Tabel Relasi / Busur (`dataset/processed/edges_*.csv`)
+
+### A. `edges_menulis.csv`
 | Kolom | Tipe Data | Deskripsi |
 | :--- | :--- | :--- |
 | `author_id` | `string` | ID dosen penulis (`nodes_dosen`) |
 | `work_id` | `string` | ID karya ilmiah (`nodes_publikasi`) |
+| `posisi_penulis` | `int` | Urutan penulis pada artikel (1 = penulis pertama, dst.) |
 
-### B. `processed/edges_kolaborasi.csv`
+### B. `edges_kolaborasi.csv`
 | Kolom | Tipe Data | Deskripsi |
 | :--- | :--- | :--- |
 | `author_id_1` | `string` | ID dosen pertama |
-| `author_id_2` | `string` | ID dosen kedua yang berkolaborasi dalam satu karya |
+| `author_id_2` | `string` | ID dosen kedua yang menulis artikel bersama |
 | `weight` | `int` | Jumlah publikasi bersama antar kedua dosen |
 
-### C. `processed/edges_membahas.csv`
+### C. `edges_membahas.csv`
 | Kolom | Tipe Data | Deskripsi |
 | :--- | :--- | :--- |
 | `work_id` | `string` | ID karya ilmiah (`nodes_publikasi`) |
 | `topic_id` | `string` | ID topik (`nodes_topik`) |
 | `score` | `float` | Skor relevansi topik dari OpenAlex (`0.0 – 1.0`) |
 
-### D. `processed/edges_pakar.csv` *(Target Link Prediction)*
+### D. `edges_pakar.csv` *(Target Link Prediction)*
 | Kolom | Tipe Data | Deskripsi |
 | :--- | :--- | :--- |
 | `author_id` | `string` | ID dosen (`nodes_dosen`) |
 | `topic_id` | `string` | ID topik keahlian (`nodes_topik`) |
-| `weight` | `int` | Frekuensi karya dosen pada topik terkait |
+| `frekuensi_publikasi` | `int` | Frekuensi karya dosen pada topik terkait |
+| `rata_rata_skor` | `float` | Rata-rata skor relevansi topik untuk dosen terkait |
 
 ---
 
-## 3. Catatan Pembersihan Data (*Data Cleaning Log*)
-* `[Tanggal]` — Cakupan prodi yang diambil: `[Contoh: S1 Sains Data, S1 Matematika, S1 Pendidikan Matematika]`
-* `[Tanggal]` — Rentang tahun publikasi: `[Contoh: 2021–2026]`
-* `[Tanggal]` — Ambang batas *fuzzy matching* nama dosen: `[Contoh: rapidfuzz >= 90% + cek manual]`
-* `[Tanggal]` — Jumlah publikasi tanpa abstrak yang dihapus/diimputasi: `[isi angka]`
+## 4. Catatan Pembersihan Data (*Data Cleaning Log*)
+* Cakupan: **52 dosen aktif** dari 5 prodi serumpun FMIPA UNESA (`2020–2026`).
+* Ambang batas *fuzzy matching*: `token_sort_ratio >= 90.0` (penanganan apostrof diperbaiki agar `"A'yunin"` cocok dengan `"Ayunin"`).
+* *(Bagian statistik jumlah baris, sparsity, imbalance ratio, dan % abstrak kosong akan diperbarui otomatis di bawah ini setelah `02_wrangling_cleaning.ipynb` selesai dijalankan.)*

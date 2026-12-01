@@ -4,24 +4,32 @@ __pycache__/
 *$py.class
 .ipynb_checkpoints/
 *.egg-info/
-.venv/
-venv/
-env/
+dist/
+build/
 
-# Credentials & Environment Secrets (JANGAN PERNAH COMMIT API KEY)
+# Virtual Environments & Credentials (JANGAN PERNAH COMMIT API KEY)
 .env
 *.env
+.venv/
+env/
+venv/
 .licenses/
 
-# Model Checkpoints & Cache Besar
-*.pt
-*.pth
-*.ckpt
-.cache/
-
-# OS & Editor Temp Files
+# IDE & OS Files
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
 *.tmp
 ~$*.docx
 ~$*.xlsx
+
+# Data Mentah Berukuran Besar & Bobot Model
+dataset/raw/*.json
+dataset/raw/*.json.gz
+models/*.pt
+models/*.pth
+*.pt
+*.pth
+*.ckpt
+.cache/
