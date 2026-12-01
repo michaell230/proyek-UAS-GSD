@@ -10,9 +10,9 @@ Repositori proyek Ujian Akhir Semester (UAS) mata kuliah **Graf Sains Data** (Se
 
 ## Anggota Tim (Kelas 2023 D)
 * **Michael Fahrudin** (`23031554___`) — Ketua
-* **Farah Raina Febiana** (`23031554___`)
+* **Farah Raina Febiana** (`23031554132`)
 * **Reva Deshinta Isyana** (`23031554153`)
-* **Zahra Zaskia Nabila** (`23031554___`)
+* **Zahra Zaskia Nabila** (`23031554222`)
 
 > **Catatan:** Lengkapi 3 digit akhir NIM anggota di atas dan pada `docs/Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx` sebelum paparan proposal / pengumpulan final.
 
