@@ -84,3 +84,22 @@
 * Cakupan: **52 dosen aktif** dari 5 prodi serumpun FMIPA UNESA (`2020–2026`).
 * Ambang batas *fuzzy matching*: `token_sort_ratio >= 90.0` (penanganan apostrof diperbaiki agar `"A'yunin"` cocok dengan `"Ayunin"`).
 * *(Bagian statistik jumlah baris, sparsity, imbalance ratio, dan % abstrak kosong akan diperbarui otomatis di bawah ini setelah `02_wrangling_cleaning.ipynb` selesai dijalankan.)*
+
+---
+
+## Ringkasan Hasil Eksekusi Dataset (Otomatis dari 02_wrangling_cleaning.ipynb)
+
+| Berkas CSV | Jumlah Baris | Kolom |
+| :--- | :---: | :--- |
+| `nodes_dosen.csv` | 52 | `author_id, nama_dosen, prodi, jumlah_publikasi_fmipa, total_sitasi` |
+| `nodes_publikasi.csv` | 1247 | `work_id, judul, abstrak, tahun_terbit, jenis_publikasi, jumlah_sitasi, doi` |
+| `nodes_topik.csv` | 607 | `topic_id, nama_topik, subfield, field, domain` |
+| `edges_menulis.csv` | 1561 | `author_id, work_id, posisi_penulis` |
+| `edges_kolaborasi.csv` | 233 | `author_id_1, author_id_2, weight` |
+| `edges_membahas.csv` | 3741 | `work_id, topic_id, score` |
+| `edges_pakar.csv` | 1964 | `author_id, topic_id, frekuensi_publikasi, rata_rata_skor` |
+
+- **Dosen Terpadankan:** `52 / 52`
+- **Sparsity Dosen-Topik:** `93.78%`
+- **Rasio Imbalance (Pos:Neg):** `1 : 15.1`
+- **Persentase Abstrak Kosong:** `1.28%`

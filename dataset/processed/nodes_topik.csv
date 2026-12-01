@@ -1,0 +1,608 @@
+topic_id,nama_topik,subfield,field,domain
+T10567,Vehicle Routing Optimization Methods,Industrial and Manufacturing Engineering,Engineering,Physical Sciences
+T11108,Municipal Solid Waste Management,Waste Management and Disposal,Environmental Science,Physical Sciences
+T12306,Urban and Freight Transport Logistics,Transportation,Social Sciences,Social Sciences
+T10273,IoT and Edge/Fog Computing,Computer Networks and Communications,Computer Science,Physical Sciences
+T13535,Wireless Sensor Networks and IoT,Control and Systems Engineering,Engineering,Physical Sciences
+T10080,Energy Efficient Wireless Sensor Networks,Computer Networks and Communications,Computer Science,Physical Sciences
+T12522,Mathematics Education and Pedagogy,Education,Social Sciences,Social Sciences
+T12590,STEM Education,Education,Social Sciences,Social Sciences
+T11299,Problem and Project Based Learning,Education,Social Sciences,Social Sciences
+T11345,Cognitive and developmental aspects of mathematical skills,Developmental and Educational Psychology,Psychology,Social Sciences
+T10547,"Education, Achievement, and Giftedness",Developmental and Educational Psychology,Psychology,Social Sciences
+T10130,Mathematics Education and Teaching Techniques,Education,Social Sciences,Social Sciences
+T14025,Educational Technology and Assessment,Information Systems,Computer Science,Physical Sciences
+T11875,Statistics Education and Methodologies,Statistics and Probability,Mathematics,Physical Sciences
+T14079,Mathematics Education and Programs,Education,Social Sciences,Social Sciences
+T10561,Educational Research and Methods,Education,Social Sciences,Social Sciences
+T11396,Artificial Intelligence in Healthcare,Health Information Management,Health Professions,Health Sciences
+T13373,Data Mining and Machine Learning Applications,Information Systems,Computer Science,Physical Sciences
+T10144,Blood Pressure and Hypertension Studies,Cardiology and Cardiovascular Medicine,Medicine,Health Sciences
+T12648,Academic Writing and Publishing,Library and Information Sciences,Social Sciences,Social Sciences
+T10712,Library Science and Information Literacy,Library and Information Sciences,Social Sciences,Social Sciences
+T12338,Digital literacy in education,Education,Social Sciences,Social Sciences
+T11820,Learning Styles and Cognitive Differences,Developmental and Educational Psychology,Psychology,Social Sciences
+T13502,Community and Sustainable Development,Development,Social Sciences,Social Sciences
+T13285,Local Governance and Development,"Geography, Planning and Development",Social Sciences,Social Sciences
+T13136,Community-based Tourism Development and Sustainability,"Tourism, Leisure and Hospitality Management","Business, Management and Accounting",Social Sciences
+T13141,Statistical Methods and Applications,Statistics and Probability,Mathematics,Physical Sciences
+T11871,Advanced Statistical Methods and Models,Statistics and Probability,Mathematics,Physical Sciences
+T13797,Probabilistic Statistics in Medicine,Statistics and Probability,Mathematics,Physical Sciences
+T10731,Educational Games and Gamification,Developmental and Educational Psychology,Psychology,Social Sciences
+T12170,History and Theory of Mathematics,History and Philosophy of Science,Arts and Humanities,Social Sciences
+T10533,Teaching and Learning Programming,Computer Science Applications,Computer Science,Physical Sciences
+T10930,Flood Risk Assessment and Management,Global and Planetary Change,Environmental Science,Physical Sciences
+T10637,Advanced Clustering Algorithms Research,Artificial Intelligence,Computer Science,Physical Sciences
+T13399,Unemployment and Economic Growth,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T11918,Forecasting Techniques and Applications,Management Science and Operations Research,Decision Sciences,Social Sciences
+T13806,Mathematical and Computational Methods,Modeling and Simulation,Mathematics,Physical Sciences
+T13412,Education and Technology Integration,Education,Social Sciences,Social Sciences
+T10243,Statistical Methods and Bayesian Inference,Statistics and Probability,Mathematics,Physical Sciences
+T14374,Statistical Methods in Epidemiology,Statistics and Probability,Mathematics,Physical Sciences
+T10596,Child Nutrition and Water Access,Nutrition and Dietetics,Nursing,Health Sciences
+T14216,Multimedia Learning Systems,Information Systems,Computer Science,Physical Sciences
+T14414,Artificial Intelligence in Education,Education,Social Sciences,Social Sciences
+T13830,Educational Curriculum and Learning Methods,Education,Social Sciences,Social Sciences
+T10072,Science Education and Pedagogy,Education,Social Sciences,Social Sciences
+T14495,Public Health and Nutrition,"Pediatrics, Perinatology and Child Health",Medicine,Health Sciences
+T11326,Stock Market Forecasting Methods,Management Science and Operations Research,Decision Sciences,Social Sciences
+T12205,Time Series Analysis and Forecasting,Signal Processing,Computer Science,Physical Sciences
+T10067,Stochastic processes and financial applications,Finance,"Economics, Econometrics and Finance",Social Sciences
+T12446,Regional Public Finance and Local Taxation,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T10446,"Income, Poverty, and Inequality",Sociology and Political Science,Social Sciences,Social Sciences
+T14440,Quality of Life Measurement,Sociology and Political Science,Social Sciences,Social Sciences
+T12504,Mathematics and Applications,Geometry and Topology,Mathematics,Physical Sciences
+T13500,Probability and Statistical Research,Statistics and Probability,Mathematics,Physical Sciences
+T12500,Reflective Practices in Education,Education,Social Sciences,Social Sciences
+T11652,Imbalanced Data Classification Techniques,Artificial Intelligence,Computer Science,Physical Sciences
+T11021,ECG Monitoring and Analysis,Cardiology and Cardiovascular Medicine,Medicine,Health Sciences
+T10745,Heart Rate Variability and Autonomic Control,Cardiology and Cardiovascular Medicine,Medicine,Health Sciences
+T13880,Innovative Education Methods and Tools,Education,Social Sciences,Social Sciences
+T14040,Problem Solving Skills Development,Applied Psychology,Psychology,Social Sciences
+T10036,Advanced Neural Network Applications,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T11038,Advanced SAR Imaging Techniques,Aerospace Engineering,Engineering,Physical Sciences
+T10689,Remote-Sensing Image Classification,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T12390,Comics and Graphic Narratives,Visual Arts and Performing Arts,Arts and Humanities,Social Sciences
+T11904,Spatial Cognition and Navigation,Experimental and Cognitive Psychology,Psychology,Social Sciences
+T12887,Educational Strategies and Epistemologies,Developmental and Educational Psychology,Psychology,Social Sciences
+T11180,Pesticide and Herbicide Environmental Studies,Pollution,Environmental Science,Physical Sciences
+T11423,Pesticide Residue Analysis and Safety,Food Science,Agricultural and Biological Sciences,Life Sciences
+T11634,Water Quality and Pollution Assessment,Water Science and Technology,Environmental Science,Physical Sciences
+T13106,"Neuroscience, Education and Cognitive Function",Cognitive Neuroscience,Neuroscience,Life Sciences
+T10747,Disaster Management and Resilience,Sociology and Political Science,Social Sciences,Social Sciences
+T11606,Infrastructure Maintenance and Monitoring,Civil and Structural Engineering,Engineering,Physical Sciences
+T10534,Structural Health Monitoring Techniques,Civil and Structural Engineering,Engineering,Physical Sciences
+T12111,Industrial Vision Systems and Defect Detection,Industrial and Manufacturing Engineering,Engineering,Physical Sciences
+T11902,Intelligent Tutoring Systems and Adaptive Learning,Artificial Intelligence,Computer Science,Physical Sciences
+T10841,Economic and Environmental Valuation,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T12033,Common Agricultural Policy and Farm Support,General Agricultural and Biological Sciences,Agricultural and Biological Sciences,Life Sciences
+T13010,Agriculture and Agroindustry Studies,General Agricultural and Biological Sciences,Agricultural and Biological Sciences,Life Sciences
+T12079,IoT Networks and Protocols,Electrical and Electronic Engineering,Engineering,Physical Sciences
+T11158,Wireless Networks and Protocols,Computer Networks and Communications,Computer Science,Physical Sciences
+T11715,Education and Critical Thinking Development,Education,Social Sciences,Social Sciences
+T12884,Educational Assessment and Pedagogy,Education,Social Sciences,Social Sciences
+T10636,Innovative Teaching and Learning Methods,Developmental and Educational Psychology,Psychology,Social Sciences
+T14066,Economic Development and Regional Competitiveness,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T12165,Environmental Education in Latin America,"Management, Monitoring, Policy and Law",Environmental Science,Physical Sciences
+T14179,Waste Management and Recycling,Waste Management and Disposal,Environmental Science,Physical Sciences
+T14449,Education and Character Development,Education,Social Sciences,Social Sciences
+T10812,Human Pose and Action Recognition,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T10331,Video Surveillance and Tracking Methods,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T11512,Anomaly Detection Techniques and Applications,Artificial Intelligence,Computer Science,Physical Sciences
+T10032,Marine Plankton and Biogeochemistry,Oceanography,Earth and Planetary Sciences,Physical Sciences
+T10029,Climate variability and models,Global and Planetary Change,Environmental Science,Physical Sciences
+T10255,Oceanographic and Atmospheric Processes,Oceanography,Earth and Planetary Sciences,Physical Sciences
+T11492,Academic integrity and plagiarism,Education,Social Sciences,Social Sciences
+T11490,Hydrological Forecasting Using AI,Environmental Engineering,Environmental Science,Physical Sciences
+T13516,Publishing and Scholarly Communication,Library and Information Sciences,Social Sciences,Social Sciences
+T10008,Teacher Education and Leadership Studies,Education,Social Sciences,Social Sciences
+T14313,Health and Well-being Studies,Clinical Psychology,Psychology,Social Sciences
+T12811,"Aging, Health, and Disability","Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T10478,Diamond and Carbon-based Materials Research,Materials Chemistry,Materials Science,Physical Sciences
+T11341,Boron and Carbon Nanomaterials Research,Materials Chemistry,Materials Science,Physical Sciences
+T10002,Advanced Chemical Physics Studies,"Atomic and Molecular Physics, and Optics",Physics and Astronomy,Physical Sciences
+T11674,Sports Analytics and Performance,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T10438,"Energy, Environment, Economic Growth",Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T10471,Climate Change Policy and Economics,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T12095,Vehicle emissions and performance,Automotive Engineering,Engineering,Physical Sciences
+T10482,Mathematical and Theoretical Epidemiology and Ecology Models,Applied Mathematics,Mathematics,Physical Sciences
+T10410,COVID-19 epidemiological studies,Modeling and Simulation,Mathematics,Physical Sciences
+T11560,Animal Disease Management and Epidemiology,Animal Science and Zoology,Agricultural and Biological Sciences,Life Sciences
+T10574,Crime Patterns and Interventions,Sociology and Political Science,Social Sciences,Social Sciences
+T14320,Optics and Image Analysis,Library and Information Sciences,Social Sciences,Social Sciences
+T13673,Library Services and Librarianship,Library and Information Sciences,Social Sciences,Social Sciences
+T14185,"Research, Science, and Academia",Management of Technology and Innovation,"Business, Management and Accounting",Social Sciences
+T14496,Educational Technology and E-Learning,Information Systems,Computer Science,Physical Sciences
+T13303,Asian Culture and Media Studies,Cultural Studies,Social Sciences,Social Sciences
+T11309,Music and Audio Processing,Signal Processing,Computer Science,Physical Sciences
+T11135,Virology and Viral Diseases,Epidemiology,Medicine,Health Sciences
+T11819,Data-Driven Disease Surveillance,Epidemiology,Medicine,Health Sciences
+T11370,Mobile Learning in Education,Information Systems,Computer Science,Physical Sciences
+T10824,Image Retrieval and Classification Techniques,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T13674,Computer Science and Engineering,Artificial Intelligence,Computer Science,Physical Sciences
+T13557,Environmental and sustainability education,Education,Social Sciences,Social Sciences
+T12687,Public Administration in Developing Nations,Political Science and International Relations,Social Sciences,Social Sciences
+T12905,Management Systems and Quality Improvement,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T13580,Management and Performance Evaluation,Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T11711,COVID-19 Pandemic Impacts,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T13032,COVID-19 Prevention and Impact,Sociology and Political Science,Social Sciences,Social Sciences
+T14051,Regional Economic Trends and Sectoral Structure,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T11550,Text and Document Classification Technologies,Artificial Intelligence,Computer Science,Physical Sciences
+T13083,Advanced Text Analysis Techniques,Artificial Intelligence,Computer Science,Physical Sciences
+T12659,Innovation Diffusion and Forecasting,Management Science and Operations Research,Decision Sciences,Social Sciences
+T11161,Consumer Market Behavior and Pricing,Marketing,"Business, Management and Accounting",Social Sciences
+T14485,Language Acquisition and Education,Education,Social Sciences,Social Sciences
+T13602,Educational Methods and Media Use,Education,Social Sciences,Social Sciences
+T10275,2D Materials and Applications,Materials Chemistry,Materials Science,Physical Sciences
+T11948,Machine Learning in Materials Science,Materials Chemistry,Materials Science,Physical Sciences
+T10083,Graphene research and applications,Materials Chemistry,Materials Science,Physical Sciences
+T10319,"Conservation, Biodiversity, and Resource Management",Global and Planetary Change,Environmental Science,Physical Sciences
+T14050,Forest Ecology and Conservation,Forestry,Agricultural and Biological Sciences,Life Sciences
+T11101,Online Learning Methods and Innovations,Education,Social Sciences,Social Sciences
+T10282,Financial Risk and Volatility Modeling,Finance,"Economics, Econometrics and Finance",Social Sciences
+T12931,Educational Methods and Outcomes,Education,Social Sciences,Social Sciences
+T13305,Teacher Professional Development and Motivation,Education,Social Sciences,Social Sciences
+T10007,Monetary Policy and Economic Impact,"General Economics, Econometrics and Finance","Economics, Econometrics and Finance",Social Sciences
+T12223,Leptospirosis research and findings,Infectious Diseases,Medicine,Health Sciences
+T13053,SMEs Development and Digital Marketing,Business and International Management,"Business, Management and Accounting",Social Sciences
+T13744,Financial Literacy and Behavior,Accounting,"Business, Management and Accounting",Social Sciences
+T11995,"FinTech, Crowdfunding, Digital Finance",Management Information Systems,"Business, Management and Accounting",Social Sciences
+T10166,Mosquito-borne diseases and control,"Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T14053,Dengue and Mosquito Control Research,"Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T10888,Augmented Reality Applications,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T11079,Creativity in Education and Neuroscience,Experimental and Cognitive Psychology,Psychology,Social Sciences
+T13872,Vocational and Entrepreneurial Education,Education,Social Sciences,Social Sciences
+T14254,Digital Media and Visual Art,Computer Graphics and Computer-Aided Design,Computer Science,Physical Sciences
+T10664,Sentiment Analysis and Opinion Mining,Artificial Intelligence,Computer Science,Physical Sciences
+T13910,Computational and Text Analysis Methods,General Social Sciences,Social Sciences,Social Sciences
+T12062,Approximation Theory and Sequence Spaces,Applied Mathematics,Mathematics,Physical Sciences
+T11777,Fixed Point Theorems Analysis,Geometry and Topology,Mathematics,Physical Sciences
+T11151,Advanced Topology and Set Theory,Geometry and Topology,Mathematics,Physical Sciences
+T10038,Tuberculosis Research and Epidemiology,Infectious Diseases,Medicine,Health Sciences
+T11122,Online Learning and Analytics,Computer Science Applications,Computer Science,Physical Sciences
+T10968,Statistical Distribution Estimation and Applications,Statistics and Probability,Mathematics,Physical Sciences
+T10555,Fire effects on ecosystems,Global and Planetary Change,Environmental Science,Physical Sciences
+T11720,Probability and Risk Models,Management Science and Operations Research,Decision Sciences,Social Sciences
+T10820,Fuzzy Logic and Control Systems,Artificial Intelligence,Computer Science,Physical Sciences
+T12135,Fuzzy Systems and Optimization,Statistics and Probability,Mathematics,Physical Sciences
+T11727,Advanced Algebra and Logic,Computational Theory and Mathematics,Computer Science,Physical Sciences
+T10168,COVID-19 and Mental Health,Clinical Psychology,Psychology,Social Sciences
+T13929,Educational Outcomes and Influences,Education,Social Sciences,Social Sciences
+T10435,Environmental Impact and Sustainability,Environmental Engineering,Environmental Science,Physical Sciences
+T11770,Fiscal Policy and Economic Growth,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T11461,Local Government Finance and Decentralization,Political Science and International Relations,Social Sciences,Social Sciences
+T13197,Spreadsheets and End-User Computing,Software,Computer Science,Physical Sciences
+T11903,Private Equity and Venture Capital,Finance,"Economics, Econometrics and Finance",Social Sciences
+T10058,Entrepreneurship Studies and Influences,Management of Technology and Innovation,"Business, Management and Accounting",Social Sciences
+T10181,Natural Language Processing Techniques,Artificial Intelligence,Computer Science,Physical Sciences
+T10759,Translation Studies and Practices,Language and Linguistics,Arts and Humanities,Social Sciences
+T10201,Speech Recognition and Synthesis,Artificial Intelligence,Computer Science,Physical Sciences
+T11164,Remote Sensing and LiDAR Applications,Forestry,Agricultural and Biological Sciences,Life Sciences
+T11039,Evaluation of Teaching Practices,Education,Social Sciences,Social Sciences
+T11545,Advanced Banach Space Theory,Mathematical Physics,Mathematics,Physical Sciences
+T11564,Mathematical Inequalities and Applications,Applied Mathematics,Mathematics,Physical Sciences
+T11186,Hydrology and Drought Analysis,Global and Planetary Change,Environmental Science,Physical Sciences
+T14010,Food Industry and Aquatic Biology,Food Science,Agricultural and Biological Sciences,Life Sciences
+T11859,Educator Training and Historical Pedagogy,Education,Social Sciences,Social Sciences
+T11911,Spatial and Panel Data Analysis,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T14256,Wood Residue Utilization and Solid Biofuels,Forestry,Agricultural and Biological Sciences,Life Sciences
+T10088,Thermochemical Biomass Conversion Processes,Fuel Technology,Energy,Physical Sciences
+T11336,Energy and Environment Impacts,Pollution,Environmental Science,Physical Sciences
+T11439,Video Analysis and Summarization,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T13173,Gender Studies in Language,Gender Studies,Social Sciences,Social Sciences
+T12556,Educational Methods and Analysis,Education,Social Sciences,Social Sciences
+T14251,Multicultural Education and Local Wisdom,Cultural Studies,Social Sciences,Social Sciences
+T10102,scientometrics and bibliometrics research,Library and Information Sciences,Social Sciences,Social Sciences
+T12107,Leprosy Research and Treatment,Infectious Diseases,Medicine,Health Sciences
+T10823,Research on Leishmaniasis Studies,"Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T13633,Public Health and Social Inequalities,Health,Social Sciences,Social Sciences
+T10632,Housing Market and Economics,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T11413,Risk and Portfolio Optimization,Management Science and Operations Research,Decision Sciences,Social Sciences
+T14019,Socioeconomic and Demographic Analysis,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T11702,Parasitic Diseases Research and Treatment,Infectious Diseases,Medicine,Health Sciences
+T10797,Accounting and Organizational Management,Accounting,"Business, Management and Accounting",Social Sciences
+T12952,School Leadership and Teacher Performance,Education,Social Sciences,Social Sciences
+T10538,Data Mining Algorithms and Applications,Information Systems,Computer Science,Physical Sciences
+T11734,Decision Support System Applications,Management Information Systems,"Business, Management and Accounting",Social Sciences
+T12842,"Youth, Drugs, and Violence","Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T10043,Substance Abuse Treatment and Outcomes,Epidemiology,Medicine,Health Sciences
+T12831,School Health and Nursing Education,"Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T10162,Online and Blended Learning,Education,Social Sciences,Social Sciences
+T10206,Meta-analysis and systematic reviews,"Statistics, Probability and Uncertainty",Decision Sciences,Social Sciences
+T10467,Psychometric Methodologies and Testing,Management Science and Operations Research,Decision Sciences,Social Sciences
+T12908,"Media, Gender, and Advertising",Gender Studies,Social Sciences,Social Sciences
+T12678,Themes in Literature Analysis,Literature and Literary Theory,Arts and Humanities,Social Sciences
+T10091,Malaria Research and Control,"Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T13530,Climate Change and Environmental Impact,Global and Planetary Change,Environmental Science,Physical Sciences
+T10791,Advanced Control Systems Optimization,Control and Systems Engineering,Engineering,Physical Sciences
+T12393,Workplace Spirituality and Leadership,Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T13815,Islamic Thought and Society Studies,Religious studies,Arts and Humanities,Social Sciences
+T12751,Leadership and Management in Organizations,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T14182,Technology-Enhanced Education Studies,Education,Social Sciences,Social Sciences
+T14250,Energy and Environmental Systems,Computer Networks and Communications,Computer Science,Physical Sciences
+T11500,Evacuation and Crowd Dynamics,Safety Research,Social Sciences,Social Sciences
+T13618,Regional Socio-Economic Development Trends,Demography,Social Sciences,Social Sciences
+T10118,SARS-CoV-2 and COVID-19 Research,Infectious Diseases,Medicine,Health Sciences
+T11832,Doctoral Education Challenges and Solutions,Education,Social Sciences,Social Sciences
+T10027,"Diabetes, Cardiovascular Risks, and Lipoproteins","Endocrinology, Diabetes and Metabolism",Medicine,Health Sciences
+T11526,Innovative Teaching Methods,Education,Social Sciences,Social Sciences
+T10284,Anaerobic Digestion and Biogas Production,"Renewable Energy, Sustainability and the Environment",Energy,Physical Sciences
+T12118,Forest Biomass Utilization and Management,"Renewable Energy, Sustainability and the Environment",Energy,Physical Sciences
+T11273,Advanced Graph Neural Networks,Artificial Intelligence,Computer Science,Physical Sciences
+T13038,Internet of Things and AI,Information Systems,Computer Science,Physical Sciences
+T11880,Forest ecology and management,Forestry,Agricultural and Biological Sciences,Life Sciences
+T14509,demographic modeling and climate adaptation,"Geography, Planning and Development",Social Sciences,Social Sciences
+T13529,School Management and Early Childhood Education,Education,Social Sciences,Social Sciences
+T10589,Early Childhood Education and Development,Education,Social Sciences,Social Sciences
+T14103,Educational Management and Quality,Information Systems,Computer Science,Physical Sciences
+T10270,Blockchain Technology Applications and Security,Information Systems,Computer Science,Physical Sciences
+T12222,IoT-based Smart Home Systems,Electrical and Electronic Engineering,Engineering,Physical Sciences
+T10541,Nonlinear Differential Equations Analysis,Applied Mathematics,Mathematics,Physical Sciences
+T10055,Diverse Aspects of Tourism Research,"Tourism, Leisure and Hospitality Management","Business, Management and Accounting",Social Sciences
+T10060,Smoking Behavior and Cessation,"Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T12592,Opinion Dynamics and Social Influence,Statistical and Nonlinear Physics,Physics and Astronomy,Physical Sciences
+T13084,Education during COVID-19 pandemic,Education,Social Sciences,Social Sciences
+T13377,Ecosystem dynamics and resilience,Global and Planetary Change,Environmental Science,Physical Sciences
+T12396,Advanced Differential Equations and Dynamical Systems,Geometry and Topology,Mathematics,Physical Sciences
+T13194,ICT in Developing Communities,Information Systems,Computer Science,Physical Sciences
+T10953,E-Government and Public Services,Political Science and International Relations,Social Sciences,Social Sciences
+T11349,Music Technology and Sound Studies,Music,Arts and Humanities,Social Sciences
+T10220,Machine Fault Diagnosis Techniques,Control and Systems Engineering,Engineering,Physical Sciences
+T14516,English Language Learning and Teaching,Education,Social Sciences,Social Sciences
+T10021,EFL/ESL Teaching and Learning,Language and Linguistics,Arts and Humanities,Social Sciences
+T12542,Second Language Learning and Teaching,Linguistics and Language,Social Sciences,Social Sciences
+T10380,Intimate Partner and Family Violence,Health,Social Sciences,Social Sciences
+T11767,Poxvirus research and outbreaks,Virology,Immunology and Microbiology,Life Sciences
+T13523,"Mathematics, Computing, and Information Processing",Computational Theory and Mathematics,Computer Science,Physical Sciences
+T10539,Sustainable Supply Chain Management,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T10880,Environmental Sustainability in Business,Marketing,"Business, Management and Accounting",Social Sciences
+T12301,Facial Nerve Paralysis Treatment and Research,Clinical Neurology,Medicine,Health Sciences
+T13542,"Grit, Self-Efficacy, and Motivation",Social Psychology,Psychology,Social Sciences
+T10099,GaN-based semiconductor devices and materials,Condensed Matter Physics,Physics and Astronomy,Physical Sciences
+T12754,Plant Growth and Agriculture Techniques,Soil Science,Agricultural and Biological Sciences,Life Sciences
+T12253,Urban Agriculture and Sustainability,Urban Studies,Social Sciences,Social Sciences
+T13478,Agricultural Extension and Farmer Empowerment,General Agricultural and Biological Sciences,Agricultural and Biological Sciences,Life Sciences
+T10546,Higher Education Governance and Development,Education,Social Sciences,Social Sciences
+T13564,Education and Public Policy,Political Science and International Relations,Social Sciences,Social Sciences
+T10884,Holomorphic and Operator Theory,Applied Mathematics,Mathematics,Physical Sciences
+T11433,Emotional Intelligence and Performance,Social Psychology,Psychology,Social Sciences
+T13246,"Agriculture, Plant Science, Crop Management",Plant Science,Agricultural and Biological Sciences,Life Sciences
+T10136,Statistical Methods and Inference,Statistics and Probability,Mathematics,Physical Sciences
+T10057,Face and Expression Recognition,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T13016,Cloud Platforms and Innovative Educational Technologies,Education,Social Sciences,Social Sciences
+T11829,Mathematical Biology Tumor Growth,Modeling and Simulation,Mathematics,Physical Sciences
+T13189,Physical Education and Training Studies,"Physical Therapy, Sports Therapy and Rehabilitation",Health Professions,Health Sciences
+T10157,Sports Performance and Training,Orthopedics and Sports Medicine,Medicine,Health Sciences
+T11209,Cardiovascular and exercise physiology,Physiology (medical),Medicine,Health Sciences
+T11587,Second Language Acquisition and Learning,Developmental and Educational Psychology,Psychology,Social Sciences
+T12070,Writing and Handwriting Education,Education,Social Sciences,Social Sciences
+T10951,Cryptographic Implementations and Security,Hardware and Architecture,Computer Science,Physical Sciences
+T11693,Cryptography and Residue Arithmetic,Information Systems,Computer Science,Physical Sciences
+T12593,Communication in Education and Healthcare,Social Psychology,Psychology,Social Sciences
+T12349,Food Chemistry and Fat Analysis,Food Science,Agricultural and Biological Sciences,Life Sciences
+T14127,Food Nutrient Composition and Product Development,Food Science,Agricultural and Biological Sciences,Life Sciences
+T12114,Sensory Analysis and Statistical Methods,Food Science,Agricultural and Biological Sciences,Life Sciences
+T14098,Energy Efficiency in Computing,Hardware and Architecture,Computer Science,Physical Sciences
+T12541,Graph Labeling and Dimension Problems,Computational Theory and Mathematics,Computer Science,Physical Sciences
+T10374,Advanced Graph Theory Research,Computational Theory and Mathematics,Computer Science,Physical Sciences
+T10948,Advanced Combinatorial Mathematics,Discrete Mathematics and Combinatorics,Mathematics,Physical Sciences
+T11822,Analytic and geometric function theory,Geometry and Topology,Mathematics,Physical Sciences
+T10470,Usability and User Interface Design,Human-Computer Interaction,Computer Science,Physical Sciences
+T13874,Information Architecture and Usability,Information Systems,Computer Science,Physical Sciences
+T10068,Technology Adoption and User Behaviour,Information Systems and Management,Decision Sciences,Social Sciences
+T14500,Smarandache Functions and Recreational Number Theory,Mathematical Physics,Mathematics,Physical Sciences
+T10959,Student Assessment and Feedback,Education,Social Sciences,Social Sciences
+T12508,Functional Equations Stability Results,Applied Mathematics,Mathematics,Physical Sciences
+T12814,Gaussian Processes and Bayesian Inference,Artificial Intelligence,Computer Science,Physical Sciences
+T10320,Neural Networks and Applications,Artificial Intelligence,Computer Science,Physical Sciences
+T11775,COVID-19 diagnosis using AI,"Radiology, Nuclear Medicine and Imaging",Medicine,Health Sciences
+T12422,Radiomics and Machine Learning in Medical Imaging,"Radiology, Nuclear Medicine and Imaging",Medicine,Health Sciences
+T11636,Artificial Intelligence in Healthcare and Education,Health Informatics,Medicine,Health Sciences
+T11901,Bayesian Methods and Mixture Models,Artificial Intelligence,Computer Science,Physical Sciences
+T13531,Surface and Thin Film Phenomena,Condensed Matter Physics,Physics and Astronomy,Physical Sciences
+T10052,Medical Image Segmentation Techniques,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T13607,Academic Publishing and Open Access,Library and Information Sciences,Social Sciences,Social Sciences
+T11890,Scientific Measurement and Uncertainty Evaluation,Instrumentation,Physics and Astronomy,Physical Sciences
+T12327,Various Chemistry Research Topics,Education,Social Sciences,Social Sciences
+T14249,Water Quality Monitoring and Analysis,Waste Management and Disposal,Environmental Science,Physical Sciences
+T10556,Global Cancer Incidence and Screening,Oncology,Medicine,Health Sciences
+T12904,Diverse Educational Innovations Studies,General Agricultural and Biological Sciences,Agricultural and Biological Sciences,Life Sciences
+T10103,Reading and Literacy Development,Developmental and Educational Psychology,Psychology,Social Sciences
+T14104,Developmental and Educational Neuropsychology,Neuropsychology and Physiological Psychology,Psychology,Social Sciences
+T14244,Consumer Behavior and Marketing Influence,Marketing,"Business, Management and Accounting",Social Sciences
+T13169,Consumer Perception and Purchasing Behavior,Marketing,"Business, Management and Accounting",Social Sciences
+T11536,Consumer Retail Behavior Studies,Marketing,"Business, Management and Accounting",Social Sciences
+T10643,Marine and coastal plant biology,Oceanography,Earth and Planetary Sciences,Physical Sciences
+T13650,Computational Physics and Python Applications,Software,Computer Science,Physical Sciences
+T10918,Memory Processes and Influences,Cognitive Neuroscience,Neuroscience,Life Sciences
+T10853,"Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",Experimental and Cognitive Psychology,Psychology,Social Sciences
+T10448,Memory and Neural Mechanisms,Cognitive Neuroscience,Neuroscience,Life Sciences
+T12250,Experimental and Theoretical Physics Studies,Education,Social Sciences,Social Sciences
+T11798,Optimal Experimental Design Methods,Management Science and Operations Research,Decision Sciences,Social Sciences
+T10560,Diabetes Management and Research,"Endocrinology, Diabetes and Metabolism",Medicine,Health Sciences
+T12799,Mobile and Web Applications,Information Systems,Computer Science,Physical Sciences
+T11694,Fluid Dynamics Simulations and Interactions,Computational Mechanics,Engineering,Physical Sciences
+T10173,Computational Fluid Dynamics and Aerodynamics,Computational Mechanics,Engineering,Physical Sciences
+T10514,Numerical methods in engineering,Mechanics of Materials,Engineering,Physical Sciences
+T10050,Multi-Criteria Decision Making,Management Science and Operations Research,Decision Sciences,Social Sciences
+T10154,Customer Service Quality and Loyalty,Marketing,"Business, Management and Accounting",Social Sciences
+T12499,"Diphtheria, Corynebacterium, and Tetanus",Infectious Diseases,Medicine,Health Sciences
+T13137,Strategic Planning and Analysis,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T13355,Marketing and Advertising Strategies,Marketing,"Business, Management and Accounting",Social Sciences
+T11065,Insect Pest Control Strategies,Plant Science,Agricultural and Biological Sciences,Life Sciences
+T12134,Insect symbiosis and bacterial influences,Insect Science,Agricultural and Biological Sciences,Life Sciences
+T11210,Mathematical Analysis and Transform Methods,Applied Mathematics,Mathematics,Physical Sciences
+T11205,Numerical methods in inverse problems,Mathematical Physics,Mathematics,Physical Sciences
+T13400,Mathematical and Theoretical Analysis,Mathematical Physics,Mathematics,Physical Sciences
+T11234,Precipitation Measurement and Analysis,Atmospheric Science,Earth and Planetary Sciences,Physical Sciences
+T10770,Soil Geostatistics and Mapping,Soil Science,Agricultural and Biological Sciences,Life Sciences
+T11898,Economics of Agriculture and Food Markets,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T14169,Public Health and Environmental Issues,"Health, Toxicology and Mutagenesis",Environmental Science,Physical Sciences
+T10100,Metaheuristic Optimization Algorithms Research,Artificial Intelligence,Computer Science,Physical Sciences
+T10517,"Financial Literacy, Pension, Retirement Analysis",Finance,"Economics, Econometrics and Finance",Social Sciences
+T10117,Advanced Combustion Engine Technologies,Fluid Flow and Transfer Processes,Chemical Engineering,Physical Sciences
+T13990,Engine and Fuel Emissions,Automotive Engineering,Engineering,Physical Sciences
+T10440,Advanced Thermoelectric Materials and Devices,Materials Chemistry,Materials Science,Physical Sciences
+T10862,AI in cancer detection,Artificial Intelligence,Computer Science,Physical Sciences
+T10146,Cervical Cancer and HPV Research,Epidemiology,Medicine,Health Sciences
+T10082,HIV/AIDS Research and Interventions,Infectious Diseases,Medicine,Health Sciences
+T14309,Employee Performance and Management,Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T10110,earthquake and tectonic studies,Geophysics,Earth and Planetary Sciences,Physical Sciences
+T13018,Seismology and Earthquake Studies,Artificial Intelligence,Computer Science,Physical Sciences
+T13800,Earthquake and Disaster Impact Studies,"Geography, Planning and Development",Social Sciences,Social Sciences
+T11780,Rabies epidemiology and control,Virology,Immunology and Microbiology,Life Sciences
+T11409,Advanced Wireless Network Optimization,Electrical and Electronic Engineering,Engineering,Physical Sciences
+T10125,MIMO-OFDM Transmission and Space-Time Coding,Electrical and Electronic Engineering,Engineering,Physical Sciences
+T10209,Global Maternal and Child Health,"Pediatrics, Perinatology and Child Health",Medicine,Health Sciences
+T12741,Maternal and Neonatal Healthcare,"Pediatrics, Perinatology and Child Health",Medicine,Health Sciences
+T14274,Non-Formal Education and Adult Literacy,Education,Social Sciences,Social Sciences
+T12693,"Migration, Ethnicity, and Economy",Sociology and Political Science,Social Sciences,Social Sciences
+T11835,Sustainability in Higher Education,Education,Social Sciences,Social Sciences
+T11998,Youth Development and Social Support,Developmental and Educational Psychology,Psychology,Social Sciences
+T11099,Autonomous Vehicle Technology and Safety,Automotive Engineering,Engineering,Physical Sciences
+T12707,Vehicle License Plate Recognition,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T13904,Artificial Intelligence Applications,Artificial Intelligence,Computer Science,Physical Sciences
+T12120,Air Quality Monitoring and Forecasting,Environmental Engineering,Environmental Science,Physical Sciences
+T10190,Air Quality and Health Impacts,"Health, Toxicology and Mutagenesis",Environmental Science,Physical Sciences
+T12384,Customer churn and segmentation,Marketing,"Business, Management and Accounting",Social Sciences
+T10466,Meteorological Phenomena and Simulations,Atmospheric Science,Earth and Planetary Sciences,Physical Sciences
+T11483,Tropical and Extratropical Cyclones Research,Atmospheric Science,Earth and Planetary Sciences,Physical Sciences
+T10616,Smart Agriculture and AI,Plant Science,Agricultural and Biological Sciences,Life Sciences
+T14365,Leaf Properties and Growth Measurement,Plant Science,Agricultural and Biological Sciences,Life Sciences
+T11891,Big Data and Business Intelligence,Management Information Systems,"Business, Management and Accounting",Social Sciences
+T12026,Explainable Artificial Intelligence (XAI),Artificial Intelligence,Computer Science,Physical Sciences
+T13702,Machine Learning in Healthcare,Artificial Intelligence,Computer Science,Physical Sciences
+T11133,UAV Applications and Optimization,Aerospace Engineering,Engineering,Physical Sciences
+T13553,Age of Information Optimization,Computer Networks and Communications,Computer Science,Physical Sciences
+T12535,Machine Learning and Data Classification,Artificial Intelligence,Computer Science,Physical Sciences
+T13061,Literacy and Educational Practices,Education,Social Sciences,Social Sciences
+T12702,Brain Tumor Detection and Classification,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T13081,Digital Education and Society,Education,Social Sciences,Social Sciences
+T12395,ICT and E-Learning in Education,Education,Social Sciences,Social Sciences
+T12128,AI in Service Interactions,Marketing,"Business, Management and Accounting",Social Sciences
+T10047,Financial Markets and Investment Strategies,Finance,"Economics, Econometrics and Finance",Social Sciences
+T12123,Financial Analysis and Corporate Governance,Accounting,"Business, Management and Accounting",Social Sciences
+T12343,Geography Education and Pedagogy,"Geography, Planning and Development",Social Sciences,Social Sciences
+T13987,Child Development and Education,Education,Social Sciences,Social Sciences
+T10711,Target Tracking and Data Fusion in Sensor Networks,Artificial Intelligence,Computer Science,Physical Sciences
+T11325,Inertial Sensor and Navigation,Aerospace Engineering,Engineering,Physical Sciences
+T10040,Adaptive Control of Nonlinear Systems,Control and Systems Engineering,Engineering,Physical Sciences
+T11130,Coding theory and cryptography,Discrete Mathematics and Combinatorics,Mathematics,Physical Sciences
+T11703,"Rings, Modules, and Algebras",Algebra and Number Theory,Mathematics,Physical Sciences
+T11321,Error Correcting Code Techniques,Computer Networks and Communications,Computer Science,Physical Sciences
+T13853,Teacher Education and Assessments,Education,Social Sciences,Social Sciences
+T13955,Evaluation Methods in Various Fields,Management Science and Operations Research,Decision Sciences,Social Sciences
+T11860,"HIV, Drug Use, Sexual Risk",Epidemiology,Medicine,Health Sciences
+T13476,Indonesian Election Politics and Participation,Political Science and International Relations,Social Sciences,Social Sciences
+T14291,Indonesian Legal and Regulatory Studies,Law,Social Sciences,Social Sciences
+T10108,Electoral Systems and Political Participation,Political Science and International Relations,Social Sciences,Social Sciences
+T10355,Impact of Technology on Adolescents,Sociology and Political Science,Social Sciences,Social Sciences
+T14114,Digital Media and Philosophy,Communication,Social Sciences,Social Sciences
+T13745,Media and Digital Communication,Communication,Social Sciences,Social Sciences
+T13559,Edcuational Technology Systems,Artificial Intelligence,Computer Science,Physical Sciences
+T12950,Educational Environments and Student Outcomes,Education,Social Sciences,Social Sciences
+T12179,Art Education and Development,Visual Arts and Performing Arts,Arts and Humanities,Social Sciences
+T13284,Psychology Research and Bibliometrics,Experimental and Cognitive Psychology,Psychology,Social Sciences
+T11697,Numerical Methods and Algorithms,Computational Theory and Mathematics,Computer Science,Physical Sciences
+T11622,Maritime Navigation and Safety,Ocean Engineering,Engineering,Physical Sciences
+T12985,Maritime Security and History,Political Science and International Relations,Social Sciences,Social Sciences
+T11223,Maritime Ports and Logistics,Industrial and Manufacturing Engineering,Engineering,Physical Sciences
+T12258,"Perfectionism, Procrastination, Anxiety Studies",Clinical Psychology,Psychology,Social Sciences
+T12010,Evaluation and Performance Assessment,Public Administration,Social Sciences,Social Sciences
+T14266,"Interdisciplinary Studies: Technology, Society, and Humanities",History and Philosophy of Science,Arts and Humanities,Social Sciences
+T12928,Education and Cultural Studies,Education,Social Sciences,Social Sciences
+T12276,Risk Management in Financial Firms,Accounting,"Business, Management and Accounting",Social Sciences
+T11653,Financial Distress and Bankruptcy Prediction,Accounting,"Business, Management and Accounting",Social Sciences
+T11046,Geotechnical Engineering and Analysis,Civil and Structural Engineering,Engineering,Physical Sciences
+T11119,Urban Stormwater Management Solutions,Environmental Engineering,Environmental Science,Physical Sciences
+T13082,Water and Land Management,"Management, Monitoring, Policy and Law",Environmental Science,Physical Sciences
+T14085,Student Stress and Coping,Developmental and Educational Psychology,Psychology,Social Sciences
+T10160,Seismic Performance and Analysis,Civil and Structural Engineering,Engineering,Physical Sciences
+T11438,Retinal Imaging and Analysis,"Radiology, Nuclear Medicine and Imaging",Medicine,Health Sciences
+T10667,Emotion and Mood Recognition,Artificial Intelligence,Computer Science,Physical Sciences
+T12488,Mental Health via Writing,Social Psychology,Psychology,Social Sciences
+T12011,"Insurance, Mortality, Demography, Risk Management",Demography,Social Sciences,Social Sciences
+T11631,"Retirement, Disability, and Employment",Demography,Social Sciences,Social Sciences
+T13855,Aerospace Engineering and Control Systems,Aerospace Engineering,Engineering,Physical Sciences
+T11081,Advanced Control Systems Design,Control and Systems Engineering,Engineering,Physical Sciences
+T12060,Child Development and Digital Technology,Education,Social Sciences,Social Sciences
+T13398,Data Analysis with R,Statistics and Probability,Mathematics,Physical Sciences
+T11675,Open Source Software Innovations,Computer Science Applications,Computer Science,Physical Sciences
+T10429,EEG and Brain-Computer Interfaces,Cognitive Neuroscience,Neuroscience,Life Sciences
+T11040,Personality Traits and Psychology,Clinical Psychology,Psychology,Social Sciences
+T13346,Digital Transformation in Financial Services,"General Economics, Econometrics and Finance","Economics, Econometrics and Finance",Social Sciences
+T14498,Educational Technology in Learning,Education,Social Sciences,Social Sciences
+T14301,Educational methodologies and cognitive development,Developmental and Educational Psychology,Psychology,Social Sciences
+T13565,Education and Learning Interventions,Education,Social Sciences,Social Sciences
+T11671,Fuzzy and Soft Set Theory,Management Science and Operations Research,Decision Sciences,Social Sciences
+T10557,Social Media and Politics,Communication,Social Sciences,Social Sciences
+T14097,Chemistry Education and Research,Education,Social Sciences,Social Sciences
+T10106,Autism Spectrum Disorder Research,Cognitive Neuroscience,Neuroscience,Life Sciences
+T13873,Educational Methods and Technology,Information Systems,Computer Science,Physical Sciences
+T13058,Soil and Land Suitability Analysis,"Management, Monitoring, Policy and Law",Environmental Science,Physical Sciences
+T13681,Engineering and Information Technology,Software,Computer Science,Physical Sciences
+T12601,Web Applications and Data Management,Information Systems,Computer Science,Physical Sciences
+T14277,Social Skills and Education,Education,Social Sciences,Social Sciences
+T11063,Rough Sets and Fuzzy Logic,Computational Theory and Mathematics,Computer Science,Physical Sciences
+T12709,Optimization and Mathematical Programming,Management Science and Operations Research,Decision Sciences,Social Sciences
+T12935,Healthcare Systems and Public Health,Epidemiology,Medicine,Health Sciences
+T13522,Cardiovascular Health and Risk Factors,Cardiology and Cardiovascular Medicine,Medicine,Health Sciences
+T11615,Control and Dynamics of Mobile Robots,Control and Systems Engineering,Engineering,Physical Sciences
+T13031,Civil and Structural Engineering Research,Civil and Structural Engineering,Engineering,Physical Sciences
+T12675,Financial Reporting and Valuation Research,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T11516,Visual and Cognitive Learning Processes,Experimental and Cognitive Psychology,Psychology,Social Sciences
+T10525,Human-Automation Interaction and Safety,Human Factors and Ergonomics,Social Sciences,Social Sciences
+T13386,Educational Methods and Teacher Development,Education,Social Sciences,Social Sciences
+T11705,Gambling Behavior and Treatments,Clinical Psychology,Psychology,Social Sciences
+T11718,Physical Education and Pedagogy,Education,Social Sciences,Social Sciences
+T14002,"Art, Technology, and Culture",Visual Arts and Performing Arts,Arts and Humanities,Social Sciences
+T10023,Schizophrenia research and treatment,Psychiatry and Mental health,Medicine,Health Sciences
+T11976,Capital Investment and Risk Analysis,Finance,"Economics, Econometrics and Finance",Social Sciences
+T12335,"Sexuality, Behavior, and Technology",Clinical Psychology,Psychology,Social Sciences
+T12164,Education Practices and Challenges,Education,Social Sciences,Social Sciences
+T14183,Banking Sector Performance and Management,Accounting,"Business, Management and Accounting",Social Sciences
+T14033,Education in Rural Contexts,Education,Social Sciences,Social Sciences
+T13116,Heat Transfer and Numerical Methods,Computational Mechanics,Engineering,Physical Sciences
+T12304,Radiative Heat Transfer Studies,Computational Mechanics,Engineering,Physical Sciences
+T10998,Heat Transfer and Optimization,Mechanical Engineering,Engineering,Physical Sciences
+T11476,Graph theory and applications,Discrete Mathematics and Combinatorics,Mathematics,Physical Sciences
+T10688,Image and Signal Denoising Methods,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T11059,Market Dynamics and Volatility,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T14412,Marine and Coastal Research,Ocean Engineering,Engineering,Physical Sciences
+T13812,AI and HR Technologies,Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T10990,Infection Control and Ventilation,Pulmonary and Respiratory Medicine,Medicine,Health Sciences
+T13316,"Crafts, Textile, and Design",Museology,Arts and Humanities,Social Sciences
+T11676,Parental Involvement in Education,Education,Social Sciences,Social Sciences
+T11192,Underwater Vehicles and Communication Systems,Ocean Engineering,Engineering,Physical Sciences
+T11148,"Language, Metaphor, and Cognition",Linguistics and Language,Social Sciences,Social Sciences
+T14358,Healthcare Quality and Satisfaction,General Health Professions,Health Professions,Health Sciences
+T12871,Healthcare Quality and Management,"Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T12201,Agricultural Engineering and Mechanization,Mechanical Engineering,Engineering,Physical Sciences
+T11312,Soil Moisture and Remote Sensing,Environmental Engineering,Environmental Science,Physical Sciences
+T11283,Experimental Learning in Engineering,Education,Social Sciences,Social Sciences
+T14270,Simulation and Modeling Applications,Control and Systems Engineering,Engineering,Physical Sciences
+T12394,Insurance and Financial Risk Management,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T12802,Competency Development and Evaluation,Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T11994,Human Resource Development and Performance Evaluation,Applied Psychology,Psychology,Social Sciences
+T13611,"Education, Management, Technology, Human Resources",Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T11479,Smart Cities and Technologies,Urban Studies,Social Sciences,Social Sciences
+T10170,Retinal Diseases and Treatments,Ophthalmology,Medicine,Health Sciences
+T12292,Graph Theory and Algorithms,Computational Theory and Mathematics,Computer Science,Physical Sciences
+T10792,Matrix Theory and Algorithms,Computational Theory and Mathematics,Computer Science,Physical Sciences
+T12998,Education and Islamic Studies,Education,Social Sciences,Social Sciences
+T14022,Cultural and Religious Practices in Indonesia,Cultural Studies,Social Sciences,Social Sciences
+T11806,Service-Learning and Community Engagement,Education,Social Sciences,Social Sciences
+T13789,Global Education Systems and Policies,Education,Social Sciences,Social Sciences
+T13387,"Politics, Economics, and Education Policy",Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T13566,Global Educational Reforms and Inequalities,Education,Social Sciences,Social Sciences
+T10431,Ethnobotanical and Medicinal Plants Studies,Plant Science,Agricultural and Biological Sciences,Life Sciences
+T14508,Vocational Education and Training,Education,Social Sciences,Social Sciences
+T13532,Apprenticeships and Vocational Education Systems,Education,Social Sciences,Social Sciences
+T14105,Cultural and Artistic Studies,Cultural Studies,Social Sciences,Social Sciences
+T12514,Fashion and Cultural Textiles,Visual Arts and Performing Arts,Arts and Humanities,Social Sciences
+T10403,Phonetics and Phonology Research,Experimental and Cognitive Psychology,Psychology,Social Sciences
+T12176,Optimization and Packing Problems,Industrial and Manufacturing Engineering,Engineering,Physical Sciences
+T14408,Coastal Management and Development,"Management, Monitoring, Policy and Law",Environmental Science,Physical Sciences
+T13420,Arduino and IoT Applications,Electrical and Electronic Engineering,Engineering,Physical Sciences
+T14225,Advanced Sensor and Control Systems,Control and Systems Engineering,Engineering,Physical Sciences
+T10216,"Migration, Refugees, and Integration",Sociology and Political Science,Social Sciences,Social Sciences
+T13513,Urban and sociocultural dynamics,Urban Studies,Social Sciences,Social Sciences
+T10601,Handwritten Text Recognition Techniques,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T12727,"Singular Perturbation, Asymptotics and Difference Schemes",Numerical Analysis,Mathematics,Physical Sciences
+T11416,Numerical Solvers for Ordinary Differential Equations,Numerical Analysis,Mathematics,Physical Sciences
+T10194,Nonlinear Partial Differential Equations,Applied Mathematics,Mathematics,Physical Sciences
+T11236,Control Systems and Identification,Control and Systems Engineering,Engineering,Physical Sciences
+T10928,Probabilistic and Robust Engineering Design,Computational Mechanics,Engineering,Physical Sciences
+T13059,"Religion, Ecology, and Ethics",Religious studies,Arts and Humanities,Social Sciences
+T14281,Islamic Finance and Communication,Sociology and Political Science,Social Sciences,Social Sciences
+T11019,Image Enhancement Techniques,Computer Vision and Pattern Recognition,Computer Science,Physical Sciences
+T11738,Ultrasound in Clinical Applications,Critical Care and Intensive Care Medicine,Medicine,Health Sciences
+T13954,Aerospace Engineering and Applications,Control and Systems Engineering,Engineering,Physical Sciences
+T10692,Urban Green Space and Health,Urban Studies,Social Sciences,Social Sciences
+T12256,Facilities and Workplace Management,Architecture,Engineering,Physical Sciences
+T11275,Composting and Vermicomposting Techniques,Soil Science,Agricultural and Biological Sciences,Life Sciences
+T10225,Essential Oils and Antimicrobial Activity,Food Science,Agricultural and Biological Sciences,Life Sciences
+T11773,Healthcare Operations and Scheduling Optimization,Management Science and Operations Research,Decision Sciences,Social Sciences
+T11095,Emergency and Acute Care Studies,Emergency Medicine,Medicine,Health Sciences
+T14416,"Health, Technology, Consumer Behavior",Health Information Management,Health Professions,Health Sciences
+T13810,Legal Systems and Institutions,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T10237,Cryptography and Data Security,Computer Networks and Communications,Computer Science,Physical Sciences
+T10803,Innovative Human-Technology Interaction,Human-Computer Interaction,Computer Science,Physical Sciences
+T12805,Cognitive Science and Mapping,Artificial Intelligence,Computer Science,Physical Sciences
+T12941,Embedded Systems and FPGA Design,Control and Systems Engineering,Engineering,Physical Sciences
+T12899,Engineering and Technology Innovations,Electrical and Electronic Engineering,Engineering,Physical Sciences
+T12602,Medical Education and Admissions,Education,Social Sciences,Social Sciences
+T12415,Employer Branding and e-HRM,Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T12509,Corporate Insolvency and Governance,Law,Social Sciences,Social Sciences
+T13439,Transport and Economic Policies,Transportation,Social Sciences,Social Sciences
+T13448,Indigenous Cultures and Socio-Education,Cultural Studies,Social Sciences,Social Sciences
+T11779,Higher Education and Employability,Education,Social Sciences,Social Sciences
+T10006,Job Satisfaction and Organizational Behavior,Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T10726,Career Development and Diversity,Applied Psychology,Psychology,Social Sciences
+T12662,Digitalization and Economic Development in Agriculture,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T10698,Transportation Planning and Optimization,Transportation,Social Sciences,Social Sciences
+T10766,Urban Heat Island Mitigation,Environmental Engineering,Environmental Science,Physical Sciences
+T13487,Statistical and numerical algorithms,Applied Mathematics,Mathematics,Physical Sciences
+T14269,Food Security and Socioeconomic Dynamics,General Agricultural and Biological Sciences,Agricultural and Biological Sciences,Life Sciences
+T12348,Rural Development and Agriculture,Development,Social Sciences,Social Sciences
+T10654,Pneumonia and Respiratory Infections,Epidemiology,Medicine,Health Sciences
+T13770,Pediatric health and respiratory diseases,"Pediatrics, Perinatology and Child Health",Medicine,Health Sciences
+T10167,Influenza Virus Research Studies,Epidemiology,Medicine,Health Sciences
+T12501,Digital Economy and Work Transformation,Sociology and Political Science,Social Sciences,Social Sciences
+T14450,Employee Welfare and Language Studies,Organizational Behavior and Human Resource Management,"Business, Management and Accounting",Social Sciences
+T10064,Complex Network Analysis Techniques,Statistical and Nonlinear Physics,Physics and Astronomy,Physical Sciences
+T14483,Education and Teacher Training,Education,Social Sciences,Social Sciences
+T10439,Climate change impacts on agriculture,Agronomy and Crop Science,Agricultural and Biological Sciences,Life Sciences
+T11805,Farm Economics and Agricultural Markets,Economics and Econometrics,"Economics, Econometrics and Finance",Social Sciences
+T11425,Diverse Music Education Insights,Music,Arts and Humanities,Social Sciences
+T14287,Music Education and Analysis,Education,Social Sciences,Social Sciences
+T11712,Intergenerational Family Dynamics and Caregiving,Sociology and Political Science,Social Sciences,Social Sciences
+T13695,"Aging, Elder Care, and Social Issues",Life-span and Life-course Studies,Social Sciences,Social Sciences
+T11265,Aging and Gerontology Research,Developmental and Educational Psychology,Psychology,Social Sciences
+T13151,Corporate Strategy and Business Model Case Studies,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T12401,Scheduling and Timetabling Solutions,Management Science and Operations Research,Decision Sciences,Social Sciences
+T13348,Pancasila Values in Education,Education,Social Sciences,Social Sciences
+T10974,Advanced Queuing Theory Analysis,Management Science and Operations Research,Decision Sciences,Social Sciences
+T13065,Mining Techniques and Economics,Industrial and Manufacturing Engineering,Engineering,Physical Sciences
+T13706,Management and Optimization Techniques,Strategy and Management,"Business, Management and Accounting",Social Sciences
+T10963,Advanced Optimization Algorithms Research,Numerical Analysis,Mathematics,Physical Sciences
+T11462,Museums and Cultural Heritage,Museology,Arts and Humanities,Social Sciences
+T12016,Web Data Mining and Analysis,Information Systems,Computer Science,Physical Sciences
+T10028,Topic Modeling,Artificial Intelligence,Computer Science,Physical Sciences
+T13014,Peace and Human Rights Education,Sociology and Political Science,Social Sciences,Social Sciences
+T14110,Islamic Studies and Radicalism,Sociology and Political Science,Social Sciences,Social Sciences
+T12177,Resource-Constrained Project Scheduling,Management Science and Operations Research,Decision Sciences,Social Sciences
+T10395,Construction Project Management and Performance,Management Science and Operations Research,Decision Sciences,Social Sciences
+T14121,Business Logistics and Inventory Control,Management Science and Operations Research,Decision Sciences,Social Sciences
+T10524,Traffic control and management,Control and Systems Engineering,Engineering,Physical Sciences
+T12798,Religious Tourism and Spaces,"Geography, Planning and Development",Social Sciences,Social Sciences
+T12241,Children's Physical and Motor Development,Developmental and Educational Psychology,Psychology,Social Sciences
+T10585,Family Dynamics and Relationships,Demography,Social Sciences,Social Sciences
+T14037,Arabic Language Education Studies,Education,Social Sciences,Social Sciences
+T14060,Education and Communication Studies,Education,Social Sciences,Social Sciences
+T12993,Psychology of Development and Education,Developmental and Educational Psychology,Psychology,Social Sciences
+T12531,Values and Moral Education,Education,Social Sciences,Social Sciences
+T10127,"Banking stability, regulation, efficiency",Finance,"Economics, Econometrics and Finance",Social Sciences
+T13970,Pharmacy and Medical Practices,Pharmacy,Health Professions,Health Sciences
+T10508,Patient Safety and Medication Errors,"Public Health, Environmental and Occupational Health",Medicine,Health Sciences
+T11000,Infection Control in Healthcare,Infectious Diseases,Medicine,Health Sciences
+T11935,"Literacy, Media, and Education",Education,Social Sciences,Social Sciences
+T10826,Behavioral and Psychological Studies,Developmental and Educational Psychology,Psychology,Social Sciences
+T11913,Animal Ecology and Behavior Studies,Ecology,Environmental Science,Physical Sciences
+T13161,Ideological and Political Education,Education,Social Sciences,Social Sciences
+T12474,Education Discipline and Inequality,Education,Social Sciences,Social Sciences
+T13131,Collaborative Teaching and Inclusion,Education,Social Sciences,Social Sciences
+T11276,Solar Radiation and Photovoltaics,"Renewable Energy, Sustainability and the Environment",Energy,Physical Sciences
+T14427,Environmental Monitoring and Data Management,"Management, Monitoring, Policy and Law",Environmental Science,Physical Sciences
+T10468,Photovoltaic System Optimization Techniques,"Renewable Energy, Sustainability and the Environment",Energy,Physical Sciences
+T10341,Coral and Marine Ecosystems Studies,Ecology,Environmental Science,Physical Sciences
+T14243,Creative Drama in Education,Visual Arts and Performing Arts,Arts and Humanities,Social Sciences
+T11391,Theatre and Performance Studies,Visual Arts and Performing Arts,Arts and Humanities,Social Sciences
+T14430,Higher Education and Teaching Methods,Education,Social Sciences,Social Sciences
+T13615,Transportation Systems and Safety,Control and Systems Engineering,Engineering,Physical Sciences
+T10780,Reliability and Maintenance Optimization,"Safety, Risk, Reliability and Quality",Engineering,Physical Sciences
+T13293,Engineering and Test Systems,Control and Systems Engineering,Engineering,Physical Sciences
+T10535,Landslides and related hazards,"Management, Monitoring, Policy and Law",Environmental Science,Physical Sciences
+T10889,Soil erosion and sediment transport,Soil Science,Agricultural and Biological Sciences,Life Sciences
+T10288,Fractional Differential Equations Solutions,Modeling and Simulation,Mathematics,Physical Sciences
+T11496,Credit Risk and Financial Regulations,Finance,"Economics, Econometrics and Finance",Social Sciences
