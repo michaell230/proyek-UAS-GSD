@@ -9,48 +9,48 @@ Repositori proyek Ujian Akhir Semester (UAS) mata kuliah **Graf Sains Data** (Se
 ---
 
 ## Anggota Tim (Kelas 2023 D)
-* **Michael Fahrudin** (`[ISI_NIM]`) — Ketua
-* **Farah Raina Febiana** (`[ISI_NIM]`)
+* **Michael Fahrudin** (`23031554___`) — Ketua
+* **Farah Raina Febiana** (`23031554___`)
 * **Reva Deshinta Isyana** (`23031554153`)
-* **Zahra Zaskia Nabila** (`[ISI_NIM]`)
+* **Zahra Zaskia Nabila** (`23031554___`)
 
-> **Catatan:** Tautan Google Docs/Drive Proposal & Laporan Tim: `[TEMPEL_LINK_GOOGLE_DOCS]`
+> **Catatan:** Lengkapi 3 digit akhir NIM anggota di atas dan pada `docs/Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx` sebelum pengumpulan final.
 
 ---
 
 ## Ringkasan Proyek
 Proyek ini memodelkan ekosistem publikasi ilmiah dari **52 dosen aktif** pada **5 program studi serumpun** di lingkungan FMIPA UNESA (S1 Sains Data, S1 Kecerdasan Artifisial, S1 Matematika, S1 Sains Aktuaria, dan S1 Pendidikan Matematika) ke dalam bentuk **Heterogeneous Knowledge Graph**.
 
-Model **Heterogeneous GraphSAGE** (`to_hetero`) dilatih untuk menyelesaikan tugas **Link Prediction** pada relasi kepakaran `(Dosen) —[PAKAR_DI]→ (Topik)` dengan kerangka *GNN Design Space*. Pada tahap inferensi, sistem menerapkan penyaringan batasan program studi (*prodi-masking*) khusus untuk **14 dosen aktif S1 Sains Data** sebagai Sistem Pendukung Keputusan (*Decision Support System*) bagi mahasiswa dalam menyusun pengajuan topik maupun bagi Koordinator Program Studi (Kaprodi) dalam memetakan kesesuaian pembimbing skripsi.
+Model **Heterogeneous GraphSAGE** (`to_hetero`) berbasis kerangka *GNN Design Space* (2 lapis dengan *Skip-Sum* dan *MLP Link Scoring Head*) dilatih untuk menyelesaikan tugas **Link Prediction** pada relasi kepakaran `(Dosen) —[PAKAR_DI]→ (Topik)`. Pada tahap inferensi, sistem menerapkan penyaringan batasan program studi (*prodi-masking*) khusus untuk **14 dosen aktif S1 Sains Data** sebagai Sistem Pendukung Keputusan (*Decision Support System*) bagi mahasiswa maupun Koordinator Program Studi (Kaprodi).
 
 ---
 
 ## Struktur Repositori
 ```text
 .
-├── README.md                                 # Dokumentasi proyek dan panduan eksekusi
-├── MANAJEMEN_TIM_DAN_KEKURANGAN.md           # Papan kontrol progres, pembagian tugas, & audit kekurangan
-├── requirements.txt                          # Daftar dependensi pustaka Python
-├── .gitignore                                # Aturan pengecualian berkas pada Git (termasuk .env & raw JSON)
+├── README.md                                                     # Dokumentasi proyek dan panduan eksekusi
+├── MANAJEMEN_TIM_DAN_KEKURANGAN.md                               # Papan kontrol progres, pembagian tugas, & audit kekurangan
+├── requirements.txt                                              # Daftar dependensi pustaka Python
+├── .gitignore                                                    # Aturan pengecualian berkas pada Git (termasuk .env & raw JSON)
 ├── docs/
-│   ├── UAS-GSD26.pdf                         # Panduan resmi UAS dari dosen
-│   ├── Rancangan_Teknis_Proyek_UAS.pdf       # Blueprint teknis tim (diperbarui ke 5 prodi)
-│   └── templates/                            # Template Proposal, Kemajuan, Laporan Akhir, & Form AI
+│   ├── UAS-GSD26.pdf                                             # Panduan resmi UAS dari dosen
+│   ├── PLANNING_PROYEK_FINAL.md                                  # Acuan teknis final yang selaras dengan Proposal
+│   ├── Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx       # Dokumen proposal proyek tim
+│   └── templates/                                                # Template resmi (Proposal, Kemajuan, Laporan, Form AI)
 ├── dataset/
-│   ├── DATA_DICTIONARY.md                    # Deskripsi skema tabel dan statistik graf
+│   ├── DATA_DICTIONARY.md                                        # Deskripsi skema tabel dan statistik graf
 │   ├── reference/
-│   │   └── master_dosen_fmipa.csv            # Data referensi 52 dosen dari 5 prodi serumpun
+│   │   └── master_dosen_fmipa.csv                                # Data referensi 52 dosen dari 5 prodi serumpun
 │   ├── raw/
-│   │   └── .gitkeep                          # Direktori arsip mentah OpenAlex (.json.gz, di-ignore Git)
+│   │   └── .gitkeep                                              # Direktori arsip mentah OpenAlex (.json.gz, di-ignore Git)
 │   └── processed/
-│       └── .gitkeep                          # Output 7 berkas CSV (nodes_*.csv & edges_*.csv)
+│       └── .gitkeep                                              # Output 7 berkas CSV (nodes_*.csv & edges_*.csv)
 ├── notebooks/
-│   ├── 01_akuisisi_data_openalex.ipynb       # Penarikan metadata publikasi via OpenAlex REST API
-│   └── 02_wrangling_cleaning.ipynb           # Entity matching, rekonstruksi abstrak, & ekspor CSV
-│   # (Tahap berikutnya: 03_eksplorasi_jaringan.ipynb & 04_modeling_gnn_evaluasi.ipynb)
+│   ├── 01_akuisisi_data_openalex.ipynb                           # Penarikan metadata publikasi via OpenAlex REST API
+│   └── 02_wrangling_cleaning.ipynb                               # Entity matching, rekonstruksi abstrak, & ekspor CSV
 └── outputs/
-    ├── visualisasi_mentah/                   # Grafik eksplorasi jaringan dan plot pelatihan
-    └── results/                              # Tabel evaluasi metrik dan hasil rekomendasi
+    ├── visualisasi_mentah/                                       # Grafik eksplorasi jaringan dan plot pelatihan
+    └── results/                                                  # Tabel evaluasi metrik dan hasil rekomendasi
 ```
 
 ---
@@ -76,5 +76,4 @@ Model **Heterogeneous GraphSAGE** (`to_hetero`) dilatih untuk menyelesaikan tuga
 3. **Jalankan Jupyter Notebook secara berurutan di folder `notebooks/`:**
    * `01_akuisisi_data_openalex.ipynb`: Mengunduh metadata karya ilmiah UNESA (2020–2026) dari OpenAlex API ke `dataset/raw/raw_openalex_unesa.json.gz`.
    * `02_wrangling_cleaning.ipynb`: Memadankan data penulis dengan `dataset/reference/master_dosen_fmipa.csv`, menghasilkan 7 berkas CSV di `dataset/processed/`, serta memperbarui statistik di `dataset/DATA_DICTIONARY.md`.
-   * *(Menunggu pengerjaan)* `03_eksplorasi_jaringan.ipynb`: Menghitung metrik sentralitas jaringan dan deteksi komunitas riset.
-   * *(Menunggu pengerjaan)* `04_modeling_gnn_evaluasi.ipynb`: Melatih model *Heterogeneous GraphSAGE* (disarankan runtime GPU di Google Colab), membandingkannya dengan *baseline* non-graf, dan menjalankan simulasi rekomendasi pembimbing skripsi.
+   * *(Tahap berikutnya)* `03_eksplorasi_jaringan.ipynb` & `04_modeling_gnn_evaluasi.ipynb`.
