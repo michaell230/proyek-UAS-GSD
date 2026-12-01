@@ -33,3 +33,9 @@ models/*.pth
 *.pth
 *.ckpt
 .cache/
+
+# Dokumen & Catatan Internal Tim / Soal & Template Kosong Dosen (Simpan Lokal Saja)
+MANAJEMEN_TIM_DAN_KEKURANGAN.md
+docs/PLANNING_PROYEK_FINAL.md
+docs/UAS-GSD26.pdf
+docs/templates/

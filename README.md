@@ -9,12 +9,10 @@ Repositori proyek Ujian Akhir Semester (UAS) mata kuliah **Graf Sains Data** (Se
 ---
 
 ## Anggota Tim (Kelas 2023 D)
-* **Michael Fahrudin** (`23031554___`) — Ketua
-* **Farah Raina Febiana** (`23031554___`)
+* **Michael Fahrudin** (`23031554139`) — Ketua
+* **Farah Raina Febiana** (`23031554132`)
 * **Reva Deshinta Isyana** (`23031554153`)
-* **Zahra Zaskia Nabila** (`23031554___`)
-
-> **Catatan:** Lengkapi 3 digit akhir NIM anggota di atas dan pada `docs/Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx` sebelum paparan proposal / pengumpulan final.
+* **Zahra Zaskia Nabila** (`23031554222`)
 
 ---
 
@@ -36,14 +34,10 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
 ```text
 .
 ├── README.md                                                     # Dokumentasi proyek, metrik aktual, & panduan eksekusi
-├── MANAJEMEN_TIM_DAN_KEKURANGAN.md                               # Papan kontrol progres, pembagian tugas, & audit kekurangan
 ├── requirements.txt                                              # Daftar dependensi pustaka Python terverifikasi
-├── .gitignore                                                    # Aturan pengecualian Git (termasuk .env & raw .json.gz)
+├── .gitignore                                                    # Aturan pengecualian berkas pada Git (.env, raw JSON, dll.)
 ├── docs/
-│   ├── UAS-GSD26.pdf                                             # Panduan resmi UAS dari dosen
-│   ├── PLANNING_PROYEK_FINAL.md                                  # Acuan teknis final yang selaras dengan Proposal
-│   ├── Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx       # Dokumen proposal proyek tim
-│   └── templates/                                                # Template resmi (Proposal, Kemajuan, Laporan, Form AI)
+│   └── Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx       # Dokumen proposal proyek tim
 ├── dataset/
 │   ├── DATA_DICTIONARY.md                                        # Deskripsi skema tabel dan statistik aktual graf
 │   ├── reference/
