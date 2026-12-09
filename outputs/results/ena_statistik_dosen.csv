@@ -1,0 +1,53 @@
+author_id,nama_dosen,prodi,jumlah_publikasi_fmipa,total_sitasi,jumlah_topik_unik,total_frekuensi_topik,bipartite_degree_centrality,komunitas_tematik
+A5003768678,A'yunin Sofro,S1 Sains Aktuaria,99,227,117,297,0.1928,3
+A5074167722,Sri Suryanti,S1 Pendidikan Matematika,83,571,83,249,0.1367,2
+A5048190155,Danang Ariyanto,S1 Sains Aktuaria,47,116,80,141,0.1318,3
+A5059986553,Dayat Hidayat,S1 Pendidikan Matematika,48,160,68,144,0.112,1
+A5054251571,Raden Sulaiman,S1 Matematika,98,289,67,294,0.1104,6
+A5033535085,Dimas Avian Maulana,S1 Sains Aktuaria,34,136,65,102,0.1071,3
+A5089875858,Yuliani Puji Astuti,S1 Sains Data,37,195,62,111,0.1021,6
+A5079346063,Rudianto Artiono,S1 Matematika,61,111,61,183,0.1005,7
+A5014605010,Ibnu Febry Kurniawan,S1 Sains Data,26,185,57,78,0.0939,0
+A5134794456,Nia Wahyu Damayanti,S1 Pendidikan Matematika,52,85,52,156,0.0857,2
+A5032875844,Muhammad Husnul Khuluq,S1 Matematika,22,20,50,66,0.0824,4
+A5014600846,Reny Amalia Permata,S1 Sains Aktuaria,25,112,48,75,0.0791,1
+A5024427140,Endah Budi Rahaju,S1 Pendidikan Matematika,119,467,47,357,0.0774,2
+A5067946330,Nonik Indrawatiningsih,S1 Pendidikan Matematika,47,210,47,141,0.0774,2
+A5069251551,Shofan Fiangga,S1 Pendidikan Matematika,43,318,46,129,0.0758,2
+A5069418160,Dwi Nur Yunianti,S1 Matematika,39,46,45,117,0.0741,6
+A5068722344,Atik Wintarti,S1 Sains Data,41,294,44,123,0.0725,2
+A5063974742,Elly Matul Imah,S1 Kecerdasan Artifisial,27,157,44,81,0.0725,0
+A5018354586,Yuni Rosita Dewi,S1 Sains Data,19,47,44,57,0.0725,4
+A5069474001,Affiati Oktaviarina,S1 Sains Aktuaria,28,41,42,84,0.0692,3
+A5030784729,Ulfa Siti Nuraini,S1 Sains Data,18,93,42,54,0.0692,0
+A5010254104,Rahmawati Erma Standsyah,S1 Matematika,26,101,41,78,0.0675,1
+A5004868057,Annisa Rahmita Soemarsono,S1 Matematika,20,51,41,60,0.0675,7
+A5098839964,Riska Wahyu Romadhonia,S1 Matematika,21,54,40,63,0.0659,3
+A5014739402,Ahmad Wachidul Kohar,S1 Pendidikan Matematika,51,341,36,153,0.0593,2
+A5010944730,Muhammad Jakfar,S1 Matematika,23,59,36,69,0.0593,5
+A5011744141,Budi Priyo Prawoto,S1 Matematika,42,76,35,126,0.0577,7
+A5056715395,Novita Vindri Harini,S1 Pendidikan Matematika,29,75,35,87,0.0577,2
+A5008321589,Riskyana Dewi Intan Puspitasari,S1 Kecerdasan Artifisial,16,78,35,48,0.0577,0
+A5024110392,Evangelista Lus Windyana Palupi,S1 Pendidikan Matematika,47,179,34,141,0.056,2
+A5020593480,Sugi Hartono,S1 Pendidikan Matematika,30,148,34,90,0.056,2
+A5063438932,Fadhilah Qalbi Annisa,S1 Kecerdasan Artifisial,13,41,30,39,0.0494,0
+A5011776835,Ike Fitriyaningsih,S1 Kecerdasan Artifisial,12,20,29,36,0.0478,0
+A5101747188,Nurul Laili,S1 Sains Data,13,36,28,39,0.0461,4
+A5081085586,Ika Kurniasari,S1 Pendidikan Matematika,43,199,27,129,0.0445,2
+A5000594747,Harmon Prayogi,S1 Kecerdasan Artifisial,13,30,27,39,0.0445,0
+A5079921913,Hasanuddin Al-Habib,S1 Sains Data,11,22,27,33,0.0445,0
+A5028525801,Dini Kinati Fardah,S1 Pendidikan Matematika,23,126,21,69,0.0346,2
+A5026738336,Dinda Galuh Guminta,S1 Sains Data,8,10,21,24,0.0346,3
+A5079649849,Siska Puspitaningsih,S1 Sains Data,8,33,21,24,0.0346,2
+A5007230299,Nina Rinda Prihartiwi,S1 Pendidikan Matematika,23,84,20,69,0.0329,2
+A5091413157,Yulia Izza El Milla,S1 Pendidikan Matematika,19,71,20,57,0.0329,2
+A5109384371,Khoridatul Huda,S1 Sains Data,8,2,20,24,0.0329,4
+A5113948327,Nurus Saadah,S1 Pendidikan Matematika,13,35,19,39,0.0313,2
+A5074908553,Belgis Ainatul Iza,S1 Sains Data,8,13,17,24,0.028,4
+A5082944129,Lestariningsih,S1 Pendidikan Matematika,7,18,13,21,0.0214,2
+A5115698005,Liza Puspita Yanti,S1 Pendidikan Matematika,7,17,11,21,0.0181,2
+A5010564238,Kartika Chandra Dewi,S1 Sains Data,4,1,11,12,0.0181,4
+A5136546379,Heri Purnawan,S1 Sains Data,3,0,9,9,0.0148,4
+A5121553833,R.A. Diva Zatadini,S1 Sains Aktuaria,3,0,7,9,0.0115,1
+A5012343588,Mukhtamilatus Sa'diyah,S1 Pendidikan Matematika,3,5,5,9,0.0082,2
+A5128081919,Sabrina Amalialevi,S1 Sains Data,1,0,3,3,0.0049,4

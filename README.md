@@ -1,4 +1,4 @@
-# Pemetaan Kolaborasi Riset dan Rekomendasi Dosen Pembimbing Skripsi FMIPA UNESA Berbasis Heterogeneous GNN
+# Prediksi Dosen Pembimbing Skripsi Berdasarkan Kesesuaian Topik Penelitian Menggunakan Heterogeneous Graph Neural Network di FMIPA UNESA
 
 Repositori proyek Ujian Akhir Semester (UAS) mata kuliah **Graf Sains Data** (Semester Gasal 2026/2027), Program Studi S1 Sains Data, Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Negeri Surabaya.
 
@@ -17,16 +17,14 @@ Repositori proyek Ujian Akhir Semester (UAS) mata kuliah **Graf Sains Data** (Se
 ---
 
 ## Ringkasan Proyek & Capaian Eksperimen
-Proyek ini memodelkan ekosistem publikasi ilmiah dari **52 dosen aktif** (`52/52` terpadankan) pada **5 program studi serumpun** FMIPA UNESA (S1 Sains Data, S1 Kecerdasan Artifisial, S1 Matematika, S1 Sains Aktuaria, dan S1 Pendidikan Matematika) ke dalam **Heterogeneous Knowledge Graph** berisi **1.906 simpul** (`52` Dosen, `1.247` Publikasi tahun 2020–2026, `607` Topik) dan **7.499 busur utama** (`1.561` `MENULIS`, `233` `BERKOLABORASI`, `3.741` `MEMBAHAS`, `1.964` `PAKAR_DI`).
+Proyek ini memodelkan ekosistem publikasi ilmiah dari **52 dosen aktif** (`52/52` terpadankan) pada **5 program studi serumpun** FMIPA UNESA (S1 Sains Data, S1 Kecerdasan Artifisial, S1 Matematika, S1 Sains Aktuaria, dan S1 Pendidikan Matematika) ke dalam **Heterogeneous Knowledge Graph** dengan skema **3 tipe simpul dan 3 relasi utama** (tanpa relasi kolaborasi): **1.906 simpul** (`52` Dosen, `1.247` Publikasi tahun 2020–2026, `607` Topik Penelitian) dan **7.266 busur utama** (`1.561` `MENULIS`, `3.741` `MEMBAHAS`, `1.964` `MEMILIKI_TOPIK_PENELITIAN`, beserta relasi balik `ditulis_oleh`, `dibahas_dalam`, dan `dimiliki_oleh`).
 
-Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`LayerNorm` + *Skip-Sum* + *L2-Normalized Scoring Head*) dilatih dan dievaluasi dengan **Temporal Holdout Split** (`Train <= 2024`, `Val 2025`, `Test 2026`) yang **100% bebas kebocoran jalur 2-hop** (`Val 2-hop = 0`, `Test 2-hop = 0`):
+Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`LayerNorm` + *Skip-Sum* + *L2-Normalized Semantic-Residual Scoring Head*) dilatih dan dievaluasi dengan **Temporal Holdout Split** (`Train <= 2024`, `Val 2025`, `Test 2026`) yang **100% bebas kebocoran jalur 2-hop** (`Val 2-hop = 0`, `Test 2-hop = 0`):
 
 | Model | ROC-AUC | Average Precision | Filtered MRR (607) | Hits@10 (Full-607) | Recall@10 (Full-607) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Baseline 0: Random Guess | 0.4812 | 0.4866 | 0.0365 | 0.1042 | 0.0173 |
-| Baseline 1: Cosine Similarity (Non-Graf) | 0.6514 | 0.6560 | 0.1131 | 0.2500 | 0.0874 |
-| Baseline 2: MLP (Non-Graf) | 0.5996 | **0.6657** | **0.1935** | **0.4792** | **0.1659** |
-| **Model Utama: Heterogeneous GraphSAGE** | **0.6521** | 0.6572 | 0.1716 | 0.4167 | 0.1584 |
+| Baseline: Random Guess | 0.4812 | 0.4866 | 0.0365 | 0.1042 | 0.0173 |
+| **Model Utama: Heterogeneous GraphSAGE** | **0.6574** | **0.6584** | **0.1858** | **0.4583** | **0.1496** |
 
 ---
 
@@ -45,15 +43,15 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
 │   │   └── openalex_author_mapping.csv                           # Pemetaan OpenAlex Author ID terkurasi
 │   ├── raw/
 │   │   └── .gitkeep                                              # Direktori arsip mentah OpenAlex (.json.gz, di-ignore Git)
-│   └── processed/                                                # 7 berkas CSV graf bersih (nodes_*.csv & edges_*.csv)
+│   └── processed/                                                # 6 berkas CSV graf bersih (3 nodes_*.csv & 3 edges_*.csv)
 ├── notebooks/
 │   ├── 01_akuisisi_data_openalex.ipynb                           # Penarikan metadata 52 dosen via OpenAlex REST API
 │   ├── 02_wrangling_cleaning.ipynb                               # Entity matching, rekonstruksi abstrak, & ekspor CSV
-│   ├── 03_eksplorasi_jaringan.ipynb                              # ENA centrality, komunitas Louvain, & visualisasi jaringan
+│   ├── 03_eksplorasi_jaringan.ipynb                              # ENA bipartit, komunitas Louvain, & visualisasi jaringan
 │   └── 04_modeling_gnn_evaluasi.ipynb                            # Temporal HeteroData, GraphSAGE, & simulasi rekomendasi
 └── outputs/
     ├── visualisasi_mentah/                                       # Grafik PNG eksplorasi jaringan, plot GNN, & HTML interaktif
-    └── results/                                                  # Tabel ENA centrality, evaluasi model, & simulasi skripsi
+    └── results/                                                  # Tabel statistik dosen ENA, evaluasi model, & simulasi skripsi
 ```
 
 ---
@@ -69,6 +67,6 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
    * Daftar gratis di https://openalex.org (*Account Settings*) lalu simpan ke file `.env` lokal Anda (`OPENALEX_API_KEY=...`, jangan pernah di-commit ke Git).
 3. **Jalankan Notebook secara berurutan di folder `notebooks/`:**
    * `01_akuisisi_data_openalex.ipynb` $\rightarrow$ menghasilkan `dataset/reference/openalex_author_mapping.csv` dan `dataset/raw/raw_openalex_unesa.json.gz`.
-   * `02_wrangling_cleaning.ipynb` $\rightarrow$ menghasilkan 7 berkas CSV di `dataset/processed/` dan memperbarui `dataset/DATA_DICTIONARY.md`.
-   * `03_eksplorasi_jaringan.ipynb` $\rightarrow$ menghasilkan analisis ENA (`outputs/results/ena_centrality_dosen.csv`) dan visualisasi PNG + HTML PyVis interaktif di `outputs/visualisasi_mentah/`.
-   * `04_modeling_gnn_evaluasi.ipynb` $\rightarrow$ melatih & mengevaluasi Heterogeneous GraphSAGE vs Baseline secara temporal, lalu menyimpan hasil di `outputs/results/` dan `outputs/visualisasi_mentah/`.
+   * `02_wrangling_cleaning.ipynb` $\rightarrow$ menghasilkan 6 berkas CSV di `dataset/processed/` dan memperbarui `dataset/DATA_DICTIONARY.md`.
+   * `03_eksplorasi_jaringan.ipynb` $\rightarrow$ menghasilkan analisis ENA bipartit (`outputs/results/ena_statistik_dosen.csv`) serta visualisasi PNG (`01_distribusi_prodi_dan_publikasi.png`, `02_jejaring_dosen_topik.png`, `03_top_topik_fmipa.png`) dan HTML PyVis (`jejaring_dosen_topik_interaktif.html`) di `outputs/visualisasi_mentah/`.
+   * `04_modeling_gnn_evaluasi.ipynb` $\rightarrow$ melatih & mengevaluasi Heterogeneous GraphSAGE vs Baseline Random Guess secara temporal, lalu menyimpan hasil di `outputs/results/` dan `outputs/visualisasi_mentah/`.

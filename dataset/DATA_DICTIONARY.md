@@ -56,25 +56,18 @@
 | `work_id` | `string` | ID karya ilmiah (`nodes_publikasi`) |
 | `posisi_penulis` | `int` | Urutan penulis pada artikel (1 = penulis pertama, dst.) |
 
-### B. `edges_kolaborasi.csv`
-| Kolom | Tipe Data | Deskripsi |
-| :--- | :--- | :--- |
-| `author_id_1` | `string` | ID dosen pertama |
-| `author_id_2` | `string` | ID dosen kedua yang menulis artikel bersama |
-| `weight` | `int` | Jumlah publikasi bersama antar kedua dosen |
-
-### C. `edges_membahas.csv`
+### B. `edges_membahas.csv`
 | Kolom | Tipe Data | Deskripsi |
 | :--- | :--- | :--- |
 | `work_id` | `string` | ID karya ilmiah (`nodes_publikasi`) |
-| `topic_id` | `string` | ID topik (`nodes_topik`) |
+| `topic_id` | `string` | ID topik penelitian (`nodes_topik`) |
 | `score` | `float` | Skor relevansi topik dari OpenAlex (`0.0 – 1.0`) |
 
-### D. `edges_pakar.csv` *(Target Link Prediction)*
+### C. `edges_memiliki_topik_penelitian.csv` *(Target Link Prediction)*
 | Kolom | Tipe Data | Deskripsi |
 | :--- | :--- | :--- |
 | `author_id` | `string` | ID dosen (`nodes_dosen`) |
-| `topic_id` | `string` | ID topik keahlian (`nodes_topik`) |
+| `topic_id` | `string` | ID topik penelitian (`nodes_topik`) |
 | `frekuensi_publikasi` | `int` | Frekuensi karya dosen pada topik terkait |
 | `rata_rata_skor` | `float` | Rata-rata skor relevansi topik untuk dosen terkait |
 
@@ -95,9 +88,8 @@
 | `nodes_publikasi.csv` | 1247 | `work_id, judul, abstrak, tahun_terbit, jenis_publikasi, jumlah_sitasi, doi` |
 | `nodes_topik.csv` | 607 | `topic_id, nama_topik, subfield, field, domain` |
 | `edges_menulis.csv` | 1561 | `author_id, work_id, posisi_penulis` |
-| `edges_kolaborasi.csv` | 233 | `author_id_1, author_id_2, weight` |
 | `edges_membahas.csv` | 3741 | `work_id, topic_id, score` |
-| `edges_pakar.csv` | 1964 | `author_id, topic_id, frekuensi_publikasi, rata_rata_skor` |
+| `edges_memiliki_topik_penelitian.csv` | 1964 | `author_id, topic_id, frekuensi_publikasi, rata_rata_skor` |
 
 - **Dosen Terpadankan:** `52 / 52`
 - **Sparsity Dosen-Topik:** `93.78%`
