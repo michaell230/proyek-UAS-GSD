@@ -41,3 +41,9 @@ REVISI GRAF SAINS DATA.docx
 docs/PLANNING_PROYEK_FINAL.md
 docs/UAS-GSD26.pdf
 docs/templates/
+
+# Foto Dosen Lokal untuk Demo GUI (Jangan Upload ke Repo Publik)
+app/static/photos/*.jpg
+app/static/photos/*.jpeg
+app/static/photos/*.png
+app/static/photos/*.webp

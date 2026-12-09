@@ -1,0 +1,90 @@
+/* Custom institutional UNESA styling complementing Tailwind CSS */
+
+:root {
+  --unesa-navy: #082b6c;
+  --unesa-blue: #0b3b91;
+  --unesa-blue-light: #1250bc;
+  --unesa-gold: #f5a623;
+  --unesa-surface: #f4f6fa;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--unesa-surface);
+  color: #0f172a;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Royal-blue architectural grid hero pattern inspired by official UNESA portals */
+.unesa-hero-bg {
+  background-color: var(--unesa-blue);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    radial-gradient(circle at 88% 18%, rgba(255, 255, 255, 0.09) 0%, transparent 45%);
+  background-size: 40px 40px, 40px 40px, 100% 100%;
+}
+
+/* Active navigation underline in UNESA gold */
+.nav-tab-btn {
+  position: relative;
+  transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+.nav-tab-btn.active {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.nav-tab-btn.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  border-radius: 2px 2px 0 0;
+  background-color: var(--unesa-gold);
+}
+
+/* Smooth lecturer card elevation */
+.lecturer-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.lecturer-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(11, 59, 145, 0.12);
+  border-color: #bfdbfe;
+}
+
+/* Modal animation & scroll lock helper */
+.modal-backdrop {
+  backdrop-filter: blur(2px);
+  background-color: rgba(15, 23, 42, 0.55);
+}
+
+/* Clean custom scrollbar inside modal */
+.clean-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.clean-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.clean-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

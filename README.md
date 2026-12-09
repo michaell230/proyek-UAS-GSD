@@ -1,3 +1,13 @@
+---
+title: Rekomendasi Dospem FMIPA UNESA
+emoji: 🎓
+colorFrom: blue
+colorTo: yellow
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # Prediksi Dosen Pembimbing Skripsi Berdasarkan Kesesuaian Topik Penelitian Menggunakan Heterogeneous Graph Neural Network di FMIPA UNESA
 
 Repositori proyek Ujian Akhir Semester (UAS) mata kuliah **Graf Sains Data** (Semester Gasal 2026/2027), Program Studi S1 Sains Data, Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Negeri Surabaya.
@@ -32,10 +42,23 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
 ```text
 .
 ├── README.md                                                     # Dokumentasi proyek, metrik aktual, & panduan eksekusi
-├── requirements.txt                                              # Daftar dependensi pustaka Python terverifikasi
-├── .gitignore                                                    # Aturan pengecualian berkas pada Git (.env, raw JSON, dll.)
+├── requirements.txt                                              # Daftar dependensi pustaka Python terverifikasi (lokal & notebook)
+├── requirements-deploy.txt                                       # Dependensi CPU-only ringan untuk container deployment publik
+├── Dockerfile                                                    # Konfigurasi Docker (port 7860) untuk Hugging Face Spaces / cloud
+├── .dockerignore                                                 # Pengecualian berkas non-runtime saat build image Docker
+├── .gitignore                                                    # Aturan pengecualian berkas pada Git (.env, raw JSON, model .pt, foto)
+├── app/
+│   ├── main.py                                                   # Server FastAPI & endpoint REST API antarmuka web
+│   ├── engine.py                                                 # Mesin inferensi Heterogeneous GraphSAGE & pencarian direktori dosen
+│   ├── model_defs.py                                             # Definisi arsitektur HomoSAGEEncoder & HeteroLinkPredModel
+│   ├── export_artifacts.py                                       # Eksportir bobot terlatih & cache embedding graf
+│   ├── templates/index.html                                      # Antarmuka web 3 tab (Rekomendasi, Direktori, Graf & Evaluasi)
+│   └── static/                                                   # CSS kustom, pengendali JS, & folder opsional foto lokal dosen
+├── models/
+│   └── .gitkeep                                                  # Direktori cache gnn_artifacts.pt (dibangun otomatis saat run/build)
 ├── docs/
-│   └── Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx       # Dokumen proposal proyek tim
+│   ├── Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx       # Dokumen proposal proyek tim
+│   └── FTransparansi-Penggunaan-KA_Kelompok_2023D.docx           # Formulir pernyataan transparansi penggunaan KA resmi UNESA
 ├── dataset/
 │   ├── DATA_DICTIONARY.md                                        # Deskripsi skema tabel dan statistik aktual graf
 │   ├── reference/
@@ -70,3 +93,21 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
    * `02_wrangling_cleaning.ipynb` $\rightarrow$ menghasilkan 6 berkas CSV di `dataset/processed/` dan memperbarui `dataset/DATA_DICTIONARY.md`.
    * `03_eksplorasi_jaringan.ipynb` $\rightarrow$ menghasilkan analisis ENA bipartit (`outputs/results/ena_statistik_dosen.csv`) serta visualisasi PNG (`01_distribusi_prodi_dan_publikasi.png`, `02_jejaring_dosen_topik.png`, `03_top_topik_fmipa.png`) dan HTML PyVis (`jejaring_dosen_topik_interaktif.html`) di `outputs/visualisasi_mentah/`.
    * `04_modeling_gnn_evaluasi.ipynb` $\rightarrow$ melatih & mengevaluasi Heterogeneous GraphSAGE vs Baseline Random Guess secara temporal, lalu menyimpan hasil di `outputs/results/` dan `outputs/visualisasi_mentah/`.
+
+---
+
+## Cara Menjalankan Aplikasi Web (GUI) Lokal
+Setelah dependensi terpasang (`pip install -r requirements.txt`), jalankan perintah berikut dari root folder proyek (`UAS/`):
+```bash
+python app/export_artifacts.py
+uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+Kemudian buka **`http://127.0.0.1:8000`** di browser. *(Langkah pertama `export_artifacts.py` hanya perlu dijalankan sekali untuk membangun cache `models/gnn_artifacts.pt`.)*
+
+---
+
+## Cara Deploy Publik Gratis (Hugging Face Spaces)
+Repositori ini sudah dikonfigurasi untuk *deployment* **Docker SDK** (`CPU Basic` 16 GB RAM, 2 vCPU, gratis untuk Space publik) dengan pre-build model otomatis di `Dockerfile`:
+1. Buat Space baru di [huggingface.co/new-space](https://huggingface.co/new-space) dan pilih SDK **Docker** (template **Blank**).
+2. Hubungkan repositori GitHub `michaell230/proyek-UAS-GSD` (atau tambahkan *remote* Hugging Face Space lalu `git push`).
+3. Tunggu proses *build* Docker selesai (±5–8 menit), lalu aplikasi langsung aktif di tautan publik `https://huggingface.co/spaces/<username>/<nama-space>`.
