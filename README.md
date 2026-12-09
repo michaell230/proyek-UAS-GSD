@@ -3,8 +3,9 @@ title: Rekomendasi Dospem FMIPA UNESA
 emoji: 🎓
 colorFrom: blue
 colorTo: yellow
-sdk: docker
-app_port: 7860
+sdk: gradio
+sdk_version: 5.49.1
+app_file: hf_app.py
 pinned: false
 ---
 
@@ -42,9 +43,10 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
 ```text
 .
 ├── README.md                                                     # Dokumentasi proyek, metrik aktual, & panduan eksekusi
-├── requirements.txt                                              # Daftar dependensi pustaka Python terverifikasi (lokal & notebook)
-├── requirements-deploy.txt                                       # Dependensi CPU-only ringan untuk container deployment publik
-├── Dockerfile                                                    # Konfigurasi Docker (port 7860) untuk Hugging Face Spaces / cloud
+├── hf_app.py                                                     # Entrypoint deploy gratis Hugging Face Spaces (Gradio SDK + FastAPI)
+├── requirements.txt                                              # Daftar dependensi pustaka Python terverifikasi (lokal & Space)
+├── requirements-deploy.txt                                       # Dependensi CPU-only ringan untuk container Docker portabel
+├── Dockerfile                                                    # Konfigurasi Docker portabel (port 7860) untuk cloud/VPS
 ├── .dockerignore                                                 # Pengecualian berkas non-runtime saat build image Docker
 ├── .gitignore                                                    # Aturan pengecualian berkas pada Git (.env, raw JSON, model .pt, foto)
 ├── app/
@@ -106,8 +108,14 @@ Kemudian buka **`http://127.0.0.1:8000`** di browser. *(Langkah pertama `export_
 
 ---
 
-## Cara Deploy Publik Gratis (Hugging Face Spaces)
-Repositori ini sudah dikonfigurasi untuk *deployment* **Docker SDK** (`CPU Basic` 16 GB RAM, 2 vCPU, gratis untuk Space publik) dengan pre-build model otomatis di `Dockerfile`:
-1. Buat Space baru di [huggingface.co/new-space](https://huggingface.co/new-space) dan pilih SDK **Docker** (template **Blank**).
-2. Hubungkan repositori GitHub `michaell230/proyek-UAS-GSD` (atau tambahkan *remote* Hugging Face Space lalu `git push`).
-3. Tunggu proses *build* Docker selesai (±5–8 menit), lalu aplikasi langsung aktif di tautan publik `https://huggingface.co/spaces/<username>/<nama-space>`.
+## Cara Deploy Publik Gratis (Hugging Face Spaces — Gradio SDK Gratis)
+Repositori ini dikonfigurasi agar berjalan pada **Gradio SDK + CPU Basic (Free)** (`16 GB RAM, 2 vCPU, gratis`) dengan tetap menyajikan antarmuka web **FastAPI FMIPA UNESA** penuh di `/` melalui `hf_app.py`:
+1. Buat Space baru di [huggingface.co/new-space](https://huggingface.co/new-space):
+   * Pilih **Gradio** (template **Blank**)
+   * Pilih hardware **CPU Basic (Free)**
+2. Push repositori ke Space (atau hubungkan GitHub `michaell230/proyek-UAS-GSD` dari menu Space):
+   ```bash
+   git remote add hf https://huggingface.co/spaces/<username>/<nama-space>
+   git push hf main
+   ```
+3. Tunggu proses instalasi & pembangunan cache model selesai (±3–6 menit). Setelah berstatus *Running*, buka URL publik Space (`https://<username>-<nama-space>.hf.space`) — halaman utama langsung menampilkan portal rekomendasi dosen pembimbing.

@@ -13,7 +13,7 @@ import pandas as pd
 import torch
 from sentence_transformers import SentenceTransformer
 
-from app.export_artifacts import ARTIFACT_PATH, build_and_save_artifacts
+from app.export_artifacts import build_and_save_artifacts, resolve_artifact_path
 from app.model_defs import MODEL_NAME, PRODI_ORDER, UAS_ROOT, HeteroLinkPredModel
 
 PHOTOS_DIR = UAS_ROOT / "app" / "static" / "photos"
@@ -57,10 +57,11 @@ class SupervisorRecommenderEngine:
     """Thread-safe CPU inference and query engine backed by NB04 GNN artifacts and CSV graph tables."""
 
     def __init__(self) -> None:
-        if not ARTIFACT_PATH.exists():
-            build_and_save_artifacts(force=False)
+        artifact_path = resolve_artifact_path()
+        if not artifact_path.exists():
+            artifact_path = build_and_save_artifacts(force=False)
 
-        bundle = torch.load(ARTIFACT_PATH, map_location="cpu", weights_only=False)
+        bundle = torch.load(artifact_path, map_location="cpu", weights_only=False)
         metadata = tuple(bundle["metadata"])
         self.model = HeteroLinkPredModel(
             metadata=metadata,

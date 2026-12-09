@@ -29,6 +29,24 @@ except ImportError:
     )
 
 ARTIFACT_PATH = UAS_ROOT / "models" / "gnn_artifacts.pt"
+FALLBACK_ARTIFACT_PATH = Path("/tmp/gnn_artifacts.pt")
+
+
+def resolve_artifact_path() -> Path:
+    """Return existing artifact path or writable target path (with /tmp fallback for Spaces)."""
+    if ARTIFACT_PATH.exists():
+        return ARTIFACT_PATH
+    if FALLBACK_ARTIFACT_PATH.exists():
+        return FALLBACK_ARTIFACT_PATH
+    try:
+        ARTIFACT_PATH.parent.mkdir(parents=True, exist_ok=True)
+        probe = ARTIFACT_PATH.parent / ".write_test"
+        probe.touch()
+        probe.unlink()
+        return ARTIFACT_PATH
+    except OSError:
+        FALLBACK_ARTIFACT_PATH.parent.mkdir(parents=True, exist_ok=True)
+        return FALLBACK_ARTIFACT_PATH
 
 
 def _sample_negatives(pos_pairs, forbidden_set, n_dosen: int, n_topik: int, seed: int = 42):
@@ -55,8 +73,9 @@ def _pack_sup(pos_l, neg_l):
 
 def build_and_save_artifacts(force: bool = False) -> Path:
     """Replicate NB04 training pipeline and save cached model state & embeddings."""
-    if ARTIFACT_PATH.exists() and not force:
-        return ARTIFACT_PATH
+    target_path = resolve_artifact_path()
+    if target_path.exists() and not force:
+        return target_path
 
     random.seed(SEED)
     np.random.seed(SEED)
@@ -271,7 +290,7 @@ def build_and_save_artifacts(force: bool = False) -> Path:
             k: v.cpu() for k, v in model.encode(gfull_dev.x_dict, gfull_dev.edge_index_dict).items()
         }
 
-    ARTIFACT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    target_path.parent.mkdir(parents=True, exist_ok=True)
     node_types, edge_types = g_2024.metadata()
     bundle = {
         "model_state_dict": {k: v.cpu() for k, v in model.state_dict().items()},
@@ -286,9 +305,9 @@ def build_and_save_artifacts(force: bool = False) -> Path:
         "emb_pub": emb_pub,
         "emb_topik": emb_topik,
     }
-    torch.save(bundle, ARTIFACT_PATH)
-    print("Artefak model & cache embedding tersimpan di:", ARTIFACT_PATH)
-    return ARTIFACT_PATH
+    torch.save(bundle, target_path)
+    print("Artefak model & cache embedding tersimpan di:", target_path)
+    return target_path
 
 
 if __name__ == "__main__":
