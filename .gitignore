@@ -38,12 +38,12 @@ models/*.pth
 MANAJEMEN_TIM_DAN_KEKURANGAN.md
 PLANNING_PROYEK_TERBARU.md
 REVISI GRAF SAINS DATA.docx
-docs/PLANNING_PROYEK_FINAL.md
-docs/UAS-GSD26.pdf
-docs/templates/
+docs/
 
-# Foto Dosen Lokal untuk Demo GUI (Jangan Upload ke Repo Publik)
-app/static/photos/*.jpg
-app/static/photos/*.jpeg
-app/static/photos/*.png
-app/static/photos/*.webp
+# Proyek Pribadi: Antarmuka Web GUI & Konfigurasi Deploy (Simpan Lokal Saja)
+app/
+models/
+hf_app.py
+Dockerfile
+.dockerignore
+requirements-deploy.txt

@@ -1,14 +1,3 @@
----
-title: Rekomendasi Dospem FMIPA UNESA
-emoji: 🎓
-colorFrom: blue
-colorTo: yellow
-sdk: gradio
-sdk_version: 5.49.1
-app_file: hf_app.py
-pinned: false
----
-
 # Prediksi Dosen Pembimbing Skripsi Berdasarkan Kesesuaian Topik Penelitian Menggunakan Heterogeneous Graph Neural Network di FMIPA UNESA
 
 Repositori proyek Ujian Akhir Semester (UAS) mata kuliah **Graf Sains Data** (Semester Gasal 2026/2027), Program Studi S1 Sains Data, Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Negeri Surabaya.
@@ -35,7 +24,7 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
 | Model | ROC-AUC | Average Precision | Filtered MRR (607) | Hits@10 (Full-607) | Recall@10 (Full-607) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Baseline: Random Guess | 0.4812 | 0.4866 | 0.0365 | 0.1042 | 0.0173 |
-| **Model Utama: Heterogeneous GraphSAGE** | **0.6574** | **0.6584** | **0.1858** | **0.4583** | **0.1496** |
+| **Model Utama: Heterogeneous GraphSAGE** | **0.6574** | **0.6583** | **0.1858** | **0.4583** | **0.1496** |
 
 ---
 
@@ -43,21 +32,8 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
 ```text
 .
 ├── README.md                                                     # Dokumentasi proyek, metrik aktual, & panduan eksekusi
-├── hf_app.py                                                     # Entrypoint deploy gratis Hugging Face Spaces (Gradio SDK + FastAPI)
-├── requirements.txt                                              # Daftar dependensi pustaka Python terverifikasi (lokal & Space)
-├── requirements-deploy.txt                                       # Dependensi CPU-only ringan untuk container Docker portabel
-├── Dockerfile                                                    # Konfigurasi Docker portabel (port 7860) untuk cloud/VPS
-├── .dockerignore                                                 # Pengecualian berkas non-runtime saat build image Docker
-├── .gitignore                                                    # Aturan pengecualian berkas pada Git (.env, raw JSON, model .pt, foto)
-├── app/
-│   ├── main.py                                                   # Server FastAPI & endpoint REST API antarmuka web
-│   ├── engine.py                                                 # Mesin inferensi Heterogeneous GraphSAGE & pencarian direktori dosen
-│   ├── model_defs.py                                             # Definisi arsitektur HomoSAGEEncoder & HeteroLinkPredModel
-│   ├── export_artifacts.py                                       # Eksportir bobot terlatih & cache embedding graf
-│   ├── templates/index.html                                      # Antarmuka web 3 tab (Rekomendasi, Direktori, Graf & Evaluasi)
-│   └── static/                                                   # CSS kustom, pengendali JS, & folder opsional foto lokal dosen
-├── models/
-│   └── .gitkeep                                                  # Direktori cache gnn_artifacts.pt (dibangun otomatis saat run/build)
+├── requirements.txt                                              # Daftar dependensi pustaka Python terverifikasi
+├── .gitignore                                                    # Aturan pengecualian berkas pada Git (.env, raw JSON, model .pt, GUI lokal)
 ├── docs/
 │   ├── Proposal_UAS_Graf_Sains_Data_FMIPA_UNESA_2023D.docx       # Dokumen proposal proyek tim
 │   └── FTransparansi-Penggunaan-KA_Kelompok_2023D.docx           # Formulir pernyataan transparansi penggunaan KA resmi UNESA
@@ -75,7 +51,7 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
 │   ├── 03_eksplorasi_jaringan.ipynb                              # ENA bipartit, komunitas Louvain, & visualisasi jaringan
 │   └── 04_modeling_gnn_evaluasi.ipynb                            # Temporal HeteroData, GraphSAGE, & simulasi rekomendasi
 └── outputs/
-    ├── visualisasi_mentah/                                       # Grafik PNG eksplorasi jaringan, plot GNN, & HTML interaktif
+    ├── visualisasi_mentah/                                       # Grafik PNG (01–10: ENA, loss/ROC, & diagram akademik) + HTML PyVis
     └── results/                                                  # Tabel statistik dosen ENA, evaluasi model, & simulasi skripsi
 ```
 
@@ -94,28 +70,4 @@ Model **Semantic-Residual Heterogeneous GraphSAGE (`to_hetero`)** 2 lapis (`Laye
    * `01_akuisisi_data_openalex.ipynb` $\rightarrow$ menghasilkan `dataset/reference/openalex_author_mapping.csv` dan `dataset/raw/raw_openalex_unesa.json.gz`.
    * `02_wrangling_cleaning.ipynb` $\rightarrow$ menghasilkan 6 berkas CSV di `dataset/processed/` dan memperbarui `dataset/DATA_DICTIONARY.md`.
    * `03_eksplorasi_jaringan.ipynb` $\rightarrow$ menghasilkan analisis ENA bipartit (`outputs/results/ena_statistik_dosen.csv`) serta visualisasi PNG (`01_distribusi_prodi_dan_publikasi.png`, `02_jejaring_dosen_topik.png`, `03_top_topik_fmipa.png`) dan HTML PyVis (`jejaring_dosen_topik_interaktif.html`) di `outputs/visualisasi_mentah/`.
-   * `04_modeling_gnn_evaluasi.ipynb` $\rightarrow$ melatih & mengevaluasi Heterogeneous GraphSAGE vs Baseline Random Guess secara temporal, lalu menyimpan hasil di `outputs/results/` dan `outputs/visualisasi_mentah/`.
-
----
-
-## Cara Menjalankan Aplikasi Web (GUI) Lokal
-Setelah dependensi terpasang (`pip install -r requirements.txt`), jalankan perintah berikut dari root folder proyek (`UAS/`):
-```bash
-python app/export_artifacts.py
-uvicorn app.main:app --host 127.0.0.1 --port 8000
-```
-Kemudian buka **`http://127.0.0.1:8000`** di browser. *(Langkah pertama `export_artifacts.py` hanya perlu dijalankan sekali untuk membangun cache `models/gnn_artifacts.pt`.)*
-
----
-
-## Cara Deploy Publik Gratis (Hugging Face Spaces — Gradio SDK Gratis)
-Repositori ini dikonfigurasi agar berjalan pada **Gradio SDK + CPU Basic (Free)** (`16 GB RAM, 2 vCPU, gratis`) dengan tetap menyajikan antarmuka web **FastAPI FMIPA UNESA** penuh di `/` melalui `hf_app.py`:
-1. Buat Space baru di [huggingface.co/new-space](https://huggingface.co/new-space):
-   * Pilih **Gradio** (template **Blank**)
-   * Pilih hardware **CPU Basic (Free)**
-2. Push repositori ke Space (atau hubungkan GitHub `michaell230/proyek-UAS-GSD` dari menu Space):
-   ```bash
-   git remote add hf https://huggingface.co/spaces/<username>/<nama-space>
-   git push hf main
-   ```
-3. Tunggu proses instalasi & pembangunan cache model selesai (±3–6 menit). Setelah berstatus *Running*, buka URL publik Space (`https://<username>-<nama-space>.hf.space`) — halaman utama langsung menampilkan portal rekomendasi dosen pembimbing.
+   * `04_modeling_gnn_evaluasi.ipynb` $\rightarrow$ melatih & mengevaluasi Heterogeneous GraphSAGE vs Baseline Random Guess secara temporal, lalu menyimpan hasil di `outputs/results/` (`evaluasi_perbandingan_model.csv`, `simulasi_rekomendasi_skripsi.csv`) dan visualisasi di `outputs/visualisasi_mentah/` (`04`–`10`).
